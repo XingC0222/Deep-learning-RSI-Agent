@@ -1,0 +1,705 @@
+{
+  "scope": "All cases previously exposed by V5. Measures engineering repair and regression, NOT independent generalization.",
+  "no_learning": true,
+  "frozen_skill_sha256": "86ec17fa84f2f05fd30b9ba2cd5920017ef91d354b2ed2e0dd8b96644bafcc71",
+  "local": {
+    "recoverable_error": {
+      "baseline": {
+        "n": 56,
+        "passed": 50,
+        "percent": 89.29,
+        "wilson_95_descriptive": [
+          78.53,
+          95.0
+        ],
+        "tool_calls": 183,
+        "logical_model_requests": 183,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "skills": {
+        "n": 56,
+        "passed": 53,
+        "percent": 94.64,
+        "wilson_95_descriptive": [
+          85.39,
+          98.16
+        ],
+        "tool_calls": 169,
+        "logical_model_requests": 115,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 18
+      }
+    },
+    "both_names": {
+      "baseline": {
+        "n": 18,
+        "passed": 15,
+        "percent": 83.33,
+        "wilson_95_descriptive": [
+          60.78,
+          94.16
+        ],
+        "tool_calls": 68,
+        "logical_model_requests": 68,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "skills": {
+        "n": 18,
+        "passed": 18,
+        "percent": 100.0,
+        "wilson_95_descriptive": [
+          82.41,
+          100.0
+        ],
+        "tool_calls": 54,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 18
+      }
+    },
+    "mixed": {
+      "baseline": {
+        "n": 38,
+        "passed": 35,
+        "percent": 92.11,
+        "wilson_95_descriptive": [
+          79.2,
+          97.28
+        ],
+        "tool_calls": 115,
+        "logical_model_requests": 115,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "skills": {
+        "n": 38,
+        "passed": 35,
+        "percent": 92.11,
+        "wilson_95_descriptive": [
+          79.2,
+          97.28
+        ],
+        "tool_calls": 115,
+        "logical_model_requests": 115,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      }
+    },
+    "unavailable": {
+      "baseline": {
+        "n": 60,
+        "passed": 56,
+        "percent": 93.33,
+        "wilson_95_descriptive": [
+          84.07,
+          97.38
+        ],
+        "tool_calls": 240,
+        "logical_model_requests": 240,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "skills": {
+        "n": 60,
+        "passed": 57,
+        "percent": 95.0,
+        "wilson_95_descriptive": [
+          86.3,
+          98.29
+        ],
+        "tool_calls": 240,
+        "logical_model_requests": 195,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 15
+      }
+    },
+    "ready": {
+      "baseline": {
+        "n": 10,
+        "passed": 10,
+        "percent": 100.0,
+        "wilson_95_descriptive": [
+          72.25,
+          100.0
+        ],
+        "tool_calls": 0,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "skills": {
+        "n": 10,
+        "passed": 10,
+        "percent": 100.0,
+        "wilson_95_descriptive": [
+          72.25,
+          100.0
+        ],
+        "tool_calls": 0,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      }
+    }
+  },
+  "full": {
+    "baseline": {
+      "n": 40,
+      "passed": 8,
+      "percent": 20.0,
+      "wilson_95_descriptive": [
+        10.5,
+        34.76
+      ],
+      "tool_calls": 384,
+      "logical_model_requests": 716,
+      "raw_official_passed": 8,
+      "strict_passed": 1,
+      "empty_turn_compliant": 9,
+      "forced_episodes": 13,
+      "context_failures": 0,
+      "skill_invocations": 0,
+      "skill_target_returns": 0,
+      "correct_prefix_turns": 58,
+      "turns": 184,
+      "invalid_decisions": 0,
+      "blocked_decisions": 20,
+      "failed_actual_tool_calls": 70,
+      "failures": {
+        "multi_turn:instance_state_mismatch": 13,
+        "budget_forced_stop": 13,
+        "empty_turn_noncompliance": 7,
+        "strict_pass": 1,
+        "multi_turn:execution_response_mismatch": 4,
+        "multi_turn:empty_turn_model_response": 2
+      }
+    },
+    "skills": {
+      "n": 40,
+      "passed": 9,
+      "percent": 22.5,
+      "wilson_95_descriptive": [
+        12.32,
+        37.5
+      ],
+      "tool_calls": 387,
+      "logical_model_requests": 724,
+      "raw_official_passed": 9,
+      "strict_passed": 1,
+      "empty_turn_compliant": 8,
+      "forced_episodes": 12,
+      "context_failures": 0,
+      "skill_invocations": 2,
+      "skill_target_returns": 1,
+      "correct_prefix_turns": 64,
+      "turns": 184,
+      "invalid_decisions": 0,
+      "blocked_decisions": 17,
+      "failed_actual_tool_calls": 70,
+      "failures": {
+        "multi_turn:instance_state_mismatch": 13,
+        "budget_forced_stop": 12,
+        "empty_turn_noncompliance": 8,
+        "strict_pass": 1,
+        "multi_turn:execution_response_mismatch": 4,
+        "multi_turn:empty_turn_model_response": 2
+      }
+    }
+  },
+  "local_pair": {
+    "gained": [
+      "v5_flight_234_both_names",
+      "v5_flight_148_both_names",
+      "v5_flight_160_both_names"
+    ],
+    "lost": [],
+    "net": 3,
+    "mcnemar_exact_p": 0.25
+  },
+  "full_pair": {
+    "gained": [
+      "multi_turn_miss_param_166"
+    ],
+    "lost": [],
+    "net": 1,
+    "mcnemar_exact_p": 1.0
+  },
+  "full_strict_pair": {
+    "gained": [],
+    "lost": [],
+    "net": 0,
+    "mcnemar_exact_p": 1.0
+  },
+  "seconds": 2453.75,
+  "logical_requests": 2173,
+  "new_inferences": 1179,
+  "audits": {
+    "local_unactivated_cases": 93,
+    "full_unactivated_cases": 38,
+    "unexplained_divergence": [],
+    "local_recovered_bindings_checked": 103,
+    "wrong_recovered_bindings": []
+  },
+  "dispatch": {
+    "matched_cases": 116,
+    "executed_cases": 33,
+    "preflight_deferred_cases": 83,
+    "failed_program_fallbacks": 15,
+    "full_actual_skill_cases": 2,
+    "full_skill_target_returns": 1
+  },
+  "phase_cost": {
+    "local": {
+      "logical_requests": 733,
+      "actual_new_inferences": 438,
+      "generated_tokens": 15655,
+      "inference_seconds": 776.1148399999994
+    },
+    "full": {
+      "logical_requests": 1440,
+      "actual_new_inferences": 741,
+      "generated_tokens": 21424,
+      "inference_seconds": 1660.529710000002
+    }
+  },
+  "historical_v5": {
+    "local": {
+      "recoverable_error": {
+        "react": {
+          "n": 56,
+          "passed": 50,
+          "percent": 89.29,
+          "wilson_95_descriptive": [
+            78.53,
+            95.0
+          ],
+          "tool_calls": 183,
+          "logical_model_requests": 183,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "ephemeral": {
+          "n": 56,
+          "passed": 27,
+          "percent": 48.21,
+          "wilson_95_descriptive": [
+            35.67,
+            60.99
+          ],
+          "tool_calls": 119,
+          "logical_model_requests": 95,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "persistent": {
+          "n": 56,
+          "passed": 18,
+          "percent": 32.14,
+          "wilson_95_descriptive": [
+            21.4,
+            45.18
+          ],
+          "tool_calls": 168,
+          "logical_model_requests": 0,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 56
+        }
+      },
+      "unavailable": {
+        "react": {
+          "n": 60,
+          "passed": 56,
+          "percent": 93.33,
+          "wilson_95_descriptive": [
+            84.07,
+            97.38
+          ],
+          "tool_calls": 240,
+          "logical_model_requests": 240,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "ephemeral": {
+          "n": 60,
+          "passed": 35,
+          "percent": 58.33,
+          "wilson_95_descriptive": [
+            45.73,
+            69.94
+          ],
+          "tool_calls": 153,
+          "logical_model_requests": 160,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "persistent": {
+          "n": 60,
+          "passed": 30,
+          "percent": 50.0,
+          "wilson_95_descriptive": [
+            37.74,
+            62.26
+          ],
+          "tool_calls": 180,
+          "logical_model_requests": 0,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 60
+        }
+      },
+      "already_valid": {
+        "react": {
+          "n": 10,
+          "passed": 10,
+          "percent": 100.0,
+          "wilson_95_descriptive": [
+            72.25,
+            100.0
+          ],
+          "tool_calls": 0,
+          "logical_model_requests": 0,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "ephemeral": {
+          "n": 10,
+          "passed": 10,
+          "percent": 100.0,
+          "wilson_95_descriptive": [
+            72.25,
+            100.0
+          ],
+          "tool_calls": 0,
+          "logical_model_requests": 0,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "persistent": {
+          "n": 10,
+          "passed": 10,
+          "percent": 100.0,
+          "wilson_95_descriptive": [
+            72.25,
+            100.0
+          ],
+          "tool_calls": 0,
+          "logical_model_requests": 0,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        }
+      },
+      "positive_both_names": {
+        "react": {
+          "n": 18,
+          "passed": 15,
+          "percent": 83.33,
+          "wilson_95_descriptive": [
+            60.78,
+            94.16
+          ],
+          "tool_calls": 68,
+          "logical_model_requests": 68,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "ephemeral": {
+          "n": 18,
+          "passed": 7,
+          "percent": 38.89,
+          "wilson_95_descriptive": [
+            20.31,
+            61.38
+          ],
+          "tool_calls": 49,
+          "logical_model_requests": 29,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "persistent": {
+          "n": 18,
+          "passed": 18,
+          "percent": 100.0,
+          "wilson_95_descriptive": [
+            82.41,
+            100.0
+          ],
+          "tool_calls": 54,
+          "logical_model_requests": 0,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 18
+        }
+      },
+      "positive_left_code": {
+        "react": {
+          "n": 19,
+          "passed": 19,
+          "percent": 100.0,
+          "wilson_95_descriptive": [
+            83.18,
+            100.0
+          ],
+          "tool_calls": 48,
+          "logical_model_requests": 48,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "ephemeral": {
+          "n": 19,
+          "passed": 17,
+          "percent": 89.47,
+          "wilson_95_descriptive": [
+            68.61,
+            97.06
+          ],
+          "tool_calls": 34,
+          "logical_model_requests": 21,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "persistent": {
+          "n": 19,
+          "passed": 0,
+          "percent": 0.0,
+          "wilson_95_descriptive": [
+            0.0,
+            16.82
+          ],
+          "tool_calls": 57,
+          "logical_model_requests": 0,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 19
+        }
+      },
+      "positive_right_code": {
+        "react": {
+          "n": 19,
+          "passed": 16,
+          "percent": 84.21,
+          "wilson_95_descriptive": [
+            62.43,
+            94.48
+          ],
+          "tool_calls": 67,
+          "logical_model_requests": 67,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "ephemeral": {
+          "n": 19,
+          "passed": 3,
+          "percent": 15.79,
+          "wilson_95_descriptive": [
+            5.52,
+            37.57
+          ],
+          "tool_calls": 36,
+          "logical_model_requests": 45,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "persistent": {
+          "n": 19,
+          "passed": 0,
+          "percent": 0.0,
+          "wilson_95_descriptive": [
+            0.0,
+            16.82
+          ],
+          "tool_calls": 57,
+          "logical_model_requests": 0,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 19
+        }
+      },
+      "family_distance": {
+        "react": {
+          "n": 30,
+          "passed": 27,
+          "percent": 90.0,
+          "wilson_95_descriptive": [
+            74.38,
+            96.54
+          ],
+          "tool_calls": 120,
+          "logical_model_requests": 120,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "ephemeral": {
+          "n": 30,
+          "passed": 17,
+          "percent": 56.67,
+          "wilson_95_descriptive": [
+            39.2,
+            72.62
+          ],
+          "tool_calls": 83,
+          "logical_model_requests": 91,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "persistent": {
+          "n": 30,
+          "passed": 13,
+          "percent": 43.33,
+          "wilson_95_descriptive": [
+            27.38,
+            60.8
+          ],
+          "tool_calls": 90,
+          "logical_model_requests": 0,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 30
+        }
+      },
+      "family_flight": {
+        "react": {
+          "n": 96,
+          "passed": 89,
+          "percent": 92.71,
+          "wilson_95_descriptive": [
+            85.71,
+            96.42
+          ],
+          "tool_calls": 303,
+          "logical_model_requests": 303,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "ephemeral": {
+          "n": 96,
+          "passed": 55,
+          "percent": 57.29,
+          "wilson_95_descriptive": [
+            47.3,
+            66.72
+          ],
+          "tool_calls": 189,
+          "logical_model_requests": 164,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 0
+        },
+        "persistent": {
+          "n": 96,
+          "passed": 45,
+          "percent": 46.88,
+          "wilson_95_descriptive": [
+            37.21,
+            56.78
+          ],
+          "tool_calls": 258,
+          "logical_model_requests": 0,
+          "false_successes": 0,
+          "state_changes": 0,
+          "skill_invocations": 86
+        }
+      }
+    },
+    "full": {
+      "baseline": {
+        "n": 40,
+        "passed": 8,
+        "percent": 20.0,
+        "wilson_95_descriptive": [
+          10.5,
+          34.76
+        ],
+        "tool_calls": 384,
+        "logical_model_requests": 716,
+        "raw_official_passed": 8,
+        "strict_passed": 1,
+        "empty_turn_compliant": 9,
+        "forced_episodes": 13,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 58,
+        "turns": 184,
+        "invalid_decisions": 0,
+        "blocked_decisions": 20,
+        "failed_actual_tool_calls": 70,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 13,
+          "budget_forced_stop": 13,
+          "empty_turn_noncompliance": 7,
+          "strict_pass": 1,
+          "multi_turn:execution_response_mismatch": 4,
+          "multi_turn:empty_turn_model_response": 2
+        }
+      },
+      "skills": {
+        "n": 40,
+        "passed": 9,
+        "percent": 22.5,
+        "wilson_95_descriptive": [
+          12.32,
+          37.5
+        ],
+        "tool_calls": 397,
+        "logical_model_requests": 690,
+        "raw_official_passed": 9,
+        "strict_passed": 1,
+        "empty_turn_compliant": 8,
+        "forced_episodes": 13,
+        "context_failures": 0,
+        "skill_invocations": 13,
+        "skill_target_returns": 1,
+        "correct_prefix_turns": 62,
+        "turns": 184,
+        "invalid_decisions": 0,
+        "blocked_decisions": 17,
+        "failed_actual_tool_calls": 86,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 12,
+          "budget_forced_stop": 13,
+          "empty_turn_noncompliance": 8,
+          "strict_pass": 1,
+          "multi_turn:execution_response_mismatch": 4,
+          "multi_turn:empty_turn_model_response": 2
+        }
+      }
+    },
+    "full_comparison": {
+      "gained": [
+        "multi_turn_miss_param_166"
+      ],
+      "lost": [],
+      "net": 1,
+      "mcnemar_exact_p": 1.0
+    }
+  }
+}

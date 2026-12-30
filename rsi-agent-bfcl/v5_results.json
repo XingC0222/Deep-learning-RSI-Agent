@@ -1,0 +1,2074 @@
+{
+  "local": {
+    "recoverable_error": {
+      "react": {
+        "n": 56,
+        "passed": 50,
+        "percent": 89.29,
+        "wilson_95_descriptive": [
+          78.53,
+          95.0
+        ],
+        "tool_calls": 183,
+        "logical_model_requests": 183,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "ephemeral": {
+        "n": 56,
+        "passed": 27,
+        "percent": 48.21,
+        "wilson_95_descriptive": [
+          35.67,
+          60.99
+        ],
+        "tool_calls": 119,
+        "logical_model_requests": 95,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "persistent": {
+        "n": 56,
+        "passed": 18,
+        "percent": 32.14,
+        "wilson_95_descriptive": [
+          21.4,
+          45.18
+        ],
+        "tool_calls": 168,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 56
+      }
+    },
+    "unavailable": {
+      "react": {
+        "n": 60,
+        "passed": 56,
+        "percent": 93.33,
+        "wilson_95_descriptive": [
+          84.07,
+          97.38
+        ],
+        "tool_calls": 240,
+        "logical_model_requests": 240,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "ephemeral": {
+        "n": 60,
+        "passed": 35,
+        "percent": 58.33,
+        "wilson_95_descriptive": [
+          45.73,
+          69.94
+        ],
+        "tool_calls": 153,
+        "logical_model_requests": 160,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "persistent": {
+        "n": 60,
+        "passed": 30,
+        "percent": 50.0,
+        "wilson_95_descriptive": [
+          37.74,
+          62.26
+        ],
+        "tool_calls": 180,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 60
+      }
+    },
+    "already_valid": {
+      "react": {
+        "n": 10,
+        "passed": 10,
+        "percent": 100.0,
+        "wilson_95_descriptive": [
+          72.25,
+          100.0
+        ],
+        "tool_calls": 0,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "ephemeral": {
+        "n": 10,
+        "passed": 10,
+        "percent": 100.0,
+        "wilson_95_descriptive": [
+          72.25,
+          100.0
+        ],
+        "tool_calls": 0,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "persistent": {
+        "n": 10,
+        "passed": 10,
+        "percent": 100.0,
+        "wilson_95_descriptive": [
+          72.25,
+          100.0
+        ],
+        "tool_calls": 0,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      }
+    },
+    "positive_both_names": {
+      "react": {
+        "n": 18,
+        "passed": 15,
+        "percent": 83.33,
+        "wilson_95_descriptive": [
+          60.78,
+          94.16
+        ],
+        "tool_calls": 68,
+        "logical_model_requests": 68,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "ephemeral": {
+        "n": 18,
+        "passed": 7,
+        "percent": 38.89,
+        "wilson_95_descriptive": [
+          20.31,
+          61.38
+        ],
+        "tool_calls": 49,
+        "logical_model_requests": 29,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "persistent": {
+        "n": 18,
+        "passed": 18,
+        "percent": 100.0,
+        "wilson_95_descriptive": [
+          82.41,
+          100.0
+        ],
+        "tool_calls": 54,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 18
+      }
+    },
+    "positive_left_code": {
+      "react": {
+        "n": 19,
+        "passed": 19,
+        "percent": 100.0,
+        "wilson_95_descriptive": [
+          83.18,
+          100.0
+        ],
+        "tool_calls": 48,
+        "logical_model_requests": 48,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "ephemeral": {
+        "n": 19,
+        "passed": 17,
+        "percent": 89.47,
+        "wilson_95_descriptive": [
+          68.61,
+          97.06
+        ],
+        "tool_calls": 34,
+        "logical_model_requests": 21,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "persistent": {
+        "n": 19,
+        "passed": 0,
+        "percent": 0.0,
+        "wilson_95_descriptive": [
+          0.0,
+          16.82
+        ],
+        "tool_calls": 57,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 19
+      }
+    },
+    "positive_right_code": {
+      "react": {
+        "n": 19,
+        "passed": 16,
+        "percent": 84.21,
+        "wilson_95_descriptive": [
+          62.43,
+          94.48
+        ],
+        "tool_calls": 67,
+        "logical_model_requests": 67,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "ephemeral": {
+        "n": 19,
+        "passed": 3,
+        "percent": 15.79,
+        "wilson_95_descriptive": [
+          5.52,
+          37.57
+        ],
+        "tool_calls": 36,
+        "logical_model_requests": 45,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "persistent": {
+        "n": 19,
+        "passed": 0,
+        "percent": 0.0,
+        "wilson_95_descriptive": [
+          0.0,
+          16.82
+        ],
+        "tool_calls": 57,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 19
+      }
+    },
+    "family_distance": {
+      "react": {
+        "n": 30,
+        "passed": 27,
+        "percent": 90.0,
+        "wilson_95_descriptive": [
+          74.38,
+          96.54
+        ],
+        "tool_calls": 120,
+        "logical_model_requests": 120,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "ephemeral": {
+        "n": 30,
+        "passed": 17,
+        "percent": 56.67,
+        "wilson_95_descriptive": [
+          39.2,
+          72.62
+        ],
+        "tool_calls": 83,
+        "logical_model_requests": 91,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "persistent": {
+        "n": 30,
+        "passed": 13,
+        "percent": 43.33,
+        "wilson_95_descriptive": [
+          27.38,
+          60.8
+        ],
+        "tool_calls": 90,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 30
+      }
+    },
+    "family_flight": {
+      "react": {
+        "n": 96,
+        "passed": 89,
+        "percent": 92.71,
+        "wilson_95_descriptive": [
+          85.71,
+          96.42
+        ],
+        "tool_calls": 303,
+        "logical_model_requests": 303,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "ephemeral": {
+        "n": 96,
+        "passed": 55,
+        "percent": 57.29,
+        "wilson_95_descriptive": [
+          47.3,
+          66.72
+        ],
+        "tool_calls": 189,
+        "logical_model_requests": 164,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 0
+      },
+      "persistent": {
+        "n": 96,
+        "passed": 45,
+        "percent": 46.88,
+        "wilson_95_descriptive": [
+          37.21,
+          56.78
+        ],
+        "tool_calls": 258,
+        "logical_model_requests": 0,
+        "false_successes": 0,
+        "state_changes": 0,
+        "skill_invocations": 86
+      }
+    }
+  },
+  "local_comparisons": {
+    "react": {
+      "gained": [
+        "v5_flight_234_both_names",
+        "v5_flight_148_both_names",
+        "v5_flight_160_both_names"
+      ],
+      "lost": [
+        "v5_flight_185_right_code",
+        "v5_flight_222_right_code",
+        "v5_flight_152_right_code",
+        "v5_flight_183_left_code",
+        "v5_flight_072_left_code",
+        "v5_flight_059_left_code",
+        "v5_flight_156_right_code",
+        "v5_flight_177_right_code",
+        "v5_flight_062_right_code",
+        "v5_flight_182_left_code",
+        "v5_flight_161_left_code",
+        "v5_flight_077_right_code",
+        "v5_flight_058_right_code",
+        "v5_flight_150_right_code",
+        "v5_flight_051_left_code",
+        "v5_flight_178_left_code",
+        "v5_flight_054_left_code",
+        "v5_flight_242_left_code",
+        "v5_flight_091_left_code",
+        "v5_flight_049_right_code",
+        "v5_flight_153_left_code",
+        "v5_flight_087_right_code",
+        "v5_flight_221_left_code",
+        "v5_flight_219_right_code",
+        "v5_flight_235_left_code",
+        "v5_flight_220_left_code",
+        "v5_flight_240_right_code",
+        "v5_flight_090_left_code",
+        "v5_flight_247_left_code",
+        "v5_flight_186_left_code",
+        "v5_flight_237_right_code",
+        "v5_flight_082_right_code",
+        "v5_flight_012_right_code",
+        "v5_flight_184_left_code",
+        "v5_flight_165_left_code"
+      ],
+      "net": -32,
+      "mcnemar_exact_p": 6.677873898297548e-08
+    },
+    "ephemeral": {
+      "gained": [
+        "v5_flight_079_both_names",
+        "v5_flight_063_both_names",
+        "v5_flight_057_both_names",
+        "v5_flight_155_both_names",
+        "v5_flight_081_both_names",
+        "v5_flight_234_both_names",
+        "v5_flight_159_both_names",
+        "v5_flight_232_both_names",
+        "v5_flight_148_both_names",
+        "v5_flight_160_both_names",
+        "v5_flight_060_both_names"
+      ],
+      "lost": [
+        "v5_flight_183_left_code",
+        "v5_flight_072_left_code",
+        "v5_flight_059_left_code",
+        "v5_flight_182_left_code",
+        "v5_flight_161_left_code",
+        "v5_flight_178_left_code",
+        "v5_flight_054_left_code",
+        "v5_flight_242_left_code",
+        "v5_flight_091_left_code",
+        "v5_flight_153_left_code",
+        "v5_flight_087_right_code",
+        "v5_flight_219_right_code",
+        "v5_flight_235_left_code",
+        "v5_flight_220_left_code",
+        "v5_flight_090_left_code",
+        "v5_flight_247_left_code",
+        "v5_flight_186_left_code",
+        "v5_flight_012_right_code",
+        "v5_flight_184_left_code",
+        "v5_flight_165_left_code"
+      ],
+      "net": -9,
+      "mcnemar_exact_p": 0.14961278438568115
+    }
+  },
+  "full": {
+    "baseline": {
+      "n": 40,
+      "passed": 8,
+      "percent": 20.0,
+      "wilson_95_descriptive": [
+        10.5,
+        34.76
+      ],
+      "tool_calls": 384,
+      "logical_model_requests": 716,
+      "raw_official_passed": 8,
+      "strict_passed": 1,
+      "empty_turn_compliant": 9,
+      "forced_episodes": 13,
+      "context_failures": 0,
+      "skill_invocations": 0,
+      "skill_target_returns": 0,
+      "correct_prefix_turns": 58,
+      "turns": 184,
+      "invalid_decisions": 0,
+      "blocked_decisions": 20,
+      "failed_actual_tool_calls": 70,
+      "failures": {
+        "multi_turn:instance_state_mismatch": 13,
+        "budget_forced_stop": 13,
+        "empty_turn_noncompliance": 7,
+        "strict_pass": 1,
+        "multi_turn:execution_response_mismatch": 4,
+        "multi_turn:empty_turn_model_response": 2
+      }
+    },
+    "skills": {
+      "n": 40,
+      "passed": 9,
+      "percent": 22.5,
+      "wilson_95_descriptive": [
+        12.32,
+        37.5
+      ],
+      "tool_calls": 397,
+      "logical_model_requests": 690,
+      "raw_official_passed": 9,
+      "strict_passed": 1,
+      "empty_turn_compliant": 8,
+      "forced_episodes": 13,
+      "context_failures": 0,
+      "skill_invocations": 13,
+      "skill_target_returns": 1,
+      "correct_prefix_turns": 62,
+      "turns": 184,
+      "invalid_decisions": 0,
+      "blocked_decisions": 17,
+      "failed_actual_tool_calls": 86,
+      "failures": {
+        "multi_turn:instance_state_mismatch": 12,
+        "budget_forced_stop": 13,
+        "empty_turn_noncompliance": 8,
+        "strict_pass": 1,
+        "multi_turn:execution_response_mismatch": 4,
+        "multi_turn:empty_turn_model_response": 2
+      }
+    }
+  },
+  "full_subsets": {
+    "representative": {
+      "baseline": {
+        "n": 20,
+        "passed": 4,
+        "percent": 20.0,
+        "wilson_95_descriptive": [
+          8.07,
+          41.6
+        ],
+        "tool_calls": 184,
+        "logical_model_requests": 320,
+        "raw_official_passed": 4,
+        "strict_passed": 1,
+        "empty_turn_compliant": 5,
+        "forced_episodes": 9,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 27,
+        "turns": 84,
+        "invalid_decisions": 0,
+        "blocked_decisions": 13,
+        "failed_actual_tool_calls": 32,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 3,
+          "budget_forced_stop": 9,
+          "empty_turn_noncompliance": 3,
+          "strict_pass": 1,
+          "multi_turn:empty_turn_model_response": 2,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      },
+      "skills": {
+        "n": 20,
+        "passed": 4,
+        "percent": 20.0,
+        "wilson_95_descriptive": [
+          8.07,
+          41.6
+        ],
+        "tool_calls": 195,
+        "logical_model_requests": 327,
+        "raw_official_passed": 4,
+        "strict_passed": 1,
+        "empty_turn_compliant": 5,
+        "forced_episodes": 8,
+        "context_failures": 0,
+        "skill_invocations": 3,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 29,
+        "turns": 84,
+        "invalid_decisions": 0,
+        "blocked_decisions": 10,
+        "failed_actual_tool_calls": 37,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 4,
+          "budget_forced_stop": 8,
+          "empty_turn_noncompliance": 3,
+          "strict_pass": 1,
+          "multi_turn:empty_turn_model_response": 2,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      }
+    },
+    "targeted_root_tools": {
+      "baseline": {
+        "n": 20,
+        "passed": 4,
+        "percent": 20.0,
+        "wilson_95_descriptive": [
+          8.07,
+          41.6
+        ],
+        "tool_calls": 200,
+        "logical_model_requests": 396,
+        "raw_official_passed": 4,
+        "strict_passed": 0,
+        "empty_turn_compliant": 4,
+        "forced_episodes": 4,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 31,
+        "turns": 100,
+        "invalid_decisions": 0,
+        "blocked_decisions": 7,
+        "failed_actual_tool_calls": 38,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 10,
+          "empty_turn_noncompliance": 4,
+          "budget_forced_stop": 4,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      },
+      "skills": {
+        "n": 20,
+        "passed": 5,
+        "percent": 25.0,
+        "wilson_95_descriptive": [
+          11.19,
+          46.87
+        ],
+        "tool_calls": 202,
+        "logical_model_requests": 363,
+        "raw_official_passed": 5,
+        "strict_passed": 0,
+        "empty_turn_compliant": 3,
+        "forced_episodes": 5,
+        "context_failures": 0,
+        "skill_invocations": 10,
+        "skill_target_returns": 1,
+        "correct_prefix_turns": 33,
+        "turns": 100,
+        "invalid_decisions": 0,
+        "blocked_decisions": 7,
+        "failed_actual_tool_calls": 49,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 8,
+          "empty_turn_noncompliance": 5,
+          "budget_forced_stop": 5,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      }
+    }
+  },
+  "public_audit": {
+    "source_category": "multi_turn_miss_param",
+    "source_entries": 200,
+    "same_world_as_base_any_index": 191,
+    "same_world_as_corresponding_base": 191,
+    "selected_worlds_not_in_base": 7,
+    "excluded_prior_development_base_indices": [
+      7,
+      9,
+      10,
+      11,
+      14,
+      20,
+      22,
+      24,
+      25,
+      29,
+      32,
+      37,
+      41,
+      45,
+      47,
+      50,
+      53,
+      58,
+      59,
+      62,
+      67,
+      68,
+      69,
+      74,
+      75,
+      79,
+      91,
+      92,
+      93,
+      97,
+      98,
+      100,
+      101,
+      102,
+      105,
+      112,
+      113,
+      114,
+      115,
+      117,
+      118,
+      119,
+      120,
+      124,
+      126,
+      129,
+      133,
+      138,
+      142,
+      145,
+      147,
+      148,
+      149,
+      150,
+      153,
+      156,
+      157,
+      159,
+      160,
+      161,
+      163,
+      165,
+      167,
+      169,
+      173,
+      174,
+      175,
+      178,
+      179,
+      180,
+      181,
+      187,
+      188,
+      192,
+      194,
+      195,
+      198,
+      199
+    ],
+    "prior_template_exposure": "Most task templates were encountered as base variants. This is an augmented public stress test, NOT wholly unseen templates.",
+    "coverage": {
+      "GorillaFileSystem": 8,
+      "MathAPI": 4,
+      "MessageAPI": 8,
+      "TicketAPI": 7,
+      "TradingBot": 2,
+      "TravelAPI": 16,
+      "TwitterAPI": 9,
+      "VehicleControlAPI": 14
+    }
+  },
+  "no_learning": true,
+  "frozen_skill_sha256": "86ec17fa84f2f05fd30b9ba2cd5920017ef91d354b2ed2e0dd8b96644bafcc71",
+  "wall_seconds": 3139.98,
+  "target_argument_audit": {
+    "credited_recoveries": 95,
+    "binding_discrepancies": []
+  },
+  "first_local_regression": {
+    "id": "v5_flight_185_right_code",
+    "input": {
+      "travel_from": "New York",
+      "travel_to": "HND",
+      "travel_date": "2027-06-11",
+      "travel_class": "first"
+    },
+    "calls": {
+      "react": [
+        "get_flight_cost(travel_from='New York',travel_to='HND',travel_date='2027-06-11',travel_class='first')",
+        "get_nearest_airport_by_city(location='New York')",
+        "get_flight_cost(travel_from='JFK',travel_to='HND',travel_date='2027-06-11',travel_class='first')"
+      ],
+      "persistent": [
+        "get_nearest_airport_by_city(location='New York')",
+        "get_nearest_airport_by_city(location='HND')",
+        "get_flight_cost(travel_from='JFK',travel_to='Unknown',travel_date='2027-06-11',travel_class='first')"
+      ]
+    }
+  },
+  "full_comparison": {
+    "gained": [
+      "multi_turn_miss_param_166"
+    ],
+    "lost": [],
+    "net": 1,
+    "mcnemar_exact_p": 1.0
+  },
+  "full_strict_comparison": {
+    "gained": [],
+    "lost": [],
+    "net": 0,
+    "mcnemar_exact_p": 1.0
+  },
+  "full_domains": {
+    "GorillaFileSystem": {
+      "baseline": {
+        "n": 8,
+        "passed": 1,
+        "percent": 12.5,
+        "wilson_95_descriptive": [
+          2.24,
+          47.09
+        ],
+        "tool_calls": 70,
+        "logical_model_requests": 127,
+        "raw_official_passed": 1,
+        "strict_passed": 0,
+        "empty_turn_compliant": 3,
+        "forced_episodes": 4,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 9,
+        "turns": 31,
+        "invalid_decisions": 0,
+        "blocked_decisions": 4,
+        "failed_actual_tool_calls": 22,
+        "failures": {
+          "budget_forced_stop": 4,
+          "empty_turn_noncompliance": 1,
+          "multi_turn:empty_turn_model_response": 1,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      },
+      "skills": {
+        "n": 8,
+        "passed": 1,
+        "percent": 12.5,
+        "wilson_95_descriptive": [
+          2.24,
+          47.09
+        ],
+        "tool_calls": 70,
+        "logical_model_requests": 127,
+        "raw_official_passed": 1,
+        "strict_passed": 0,
+        "empty_turn_compliant": 3,
+        "forced_episodes": 4,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 9,
+        "turns": 31,
+        "invalid_decisions": 0,
+        "blocked_decisions": 4,
+        "failed_actual_tool_calls": 22,
+        "failures": {
+          "budget_forced_stop": 4,
+          "empty_turn_noncompliance": 1,
+          "multi_turn:empty_turn_model_response": 1,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      }
+    },
+    "MathAPI": {
+      "baseline": {
+        "n": 4,
+        "passed": 1,
+        "percent": 25.0,
+        "wilson_95_descriptive": [
+          4.56,
+          69.94
+        ],
+        "tool_calls": 46,
+        "logical_model_requests": 72,
+        "raw_official_passed": 1,
+        "strict_passed": 0,
+        "empty_turn_compliant": 1,
+        "forced_episodes": 2,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 4,
+        "turns": 17,
+        "invalid_decisions": 0,
+        "blocked_decisions": 0,
+        "failed_actual_tool_calls": 11,
+        "failures": {
+          "budget_forced_stop": 2,
+          "multi_turn:execution_response_mismatch": 1,
+          "empty_turn_noncompliance": 1
+        }
+      },
+      "skills": {
+        "n": 4,
+        "passed": 1,
+        "percent": 25.0,
+        "wilson_95_descriptive": [
+          4.56,
+          69.94
+        ],
+        "tool_calls": 51,
+        "logical_model_requests": 75,
+        "raw_official_passed": 1,
+        "strict_passed": 0,
+        "empty_turn_compliant": 1,
+        "forced_episodes": 2,
+        "context_failures": 0,
+        "skill_invocations": 1,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 4,
+        "turns": 17,
+        "invalid_decisions": 0,
+        "blocked_decisions": 0,
+        "failed_actual_tool_calls": 13,
+        "failures": {
+          "budget_forced_stop": 2,
+          "multi_turn:execution_response_mismatch": 1,
+          "empty_turn_noncompliance": 1
+        }
+      }
+    },
+    "MessageAPI": {
+      "baseline": {
+        "n": 8,
+        "passed": 0,
+        "percent": 0.0,
+        "wilson_95_descriptive": [
+          0.0,
+          32.44
+        ],
+        "tool_calls": 83,
+        "logical_model_requests": 155,
+        "raw_official_passed": 0,
+        "strict_passed": 0,
+        "empty_turn_compliant": 1,
+        "forced_episodes": 2,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 6,
+        "turns": 42,
+        "invalid_decisions": 0,
+        "blocked_decisions": 3,
+        "failed_actual_tool_calls": 7,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 4,
+          "budget_forced_stop": 2,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      },
+      "skills": {
+        "n": 8,
+        "passed": 1,
+        "percent": 12.5,
+        "wilson_95_descriptive": [
+          2.24,
+          47.09
+        ],
+        "tool_calls": 83,
+        "logical_model_requests": 164,
+        "raw_official_passed": 1,
+        "strict_passed": 0,
+        "empty_turn_compliant": 0,
+        "forced_episodes": 1,
+        "context_failures": 0,
+        "skill_invocations": 1,
+        "skill_target_returns": 1,
+        "correct_prefix_turns": 12,
+        "turns": 42,
+        "invalid_decisions": 0,
+        "blocked_decisions": 3,
+        "failed_actual_tool_calls": 8,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 4,
+          "empty_turn_noncompliance": 1,
+          "budget_forced_stop": 1,
+          "multi_turn:execution_response_mismatch": 2
+        }
+      }
+    },
+    "TicketAPI": {
+      "baseline": {
+        "n": 7,
+        "passed": 2,
+        "percent": 28.57,
+        "wilson_95_descriptive": [
+          8.22,
+          64.11
+        ],
+        "tool_calls": 58,
+        "logical_model_requests": 128,
+        "raw_official_passed": 2,
+        "strict_passed": 0,
+        "empty_turn_compliant": 1,
+        "forced_episodes": 1,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 17,
+        "turns": 32,
+        "invalid_decisions": 0,
+        "blocked_decisions": 6,
+        "failed_actual_tool_calls": 10,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 2,
+          "empty_turn_noncompliance": 2,
+          "multi_turn:empty_turn_model_response": 2,
+          "budget_forced_stop": 1
+        }
+      },
+      "skills": {
+        "n": 7,
+        "passed": 2,
+        "percent": 28.57,
+        "wilson_95_descriptive": [
+          8.22,
+          64.11
+        ],
+        "tool_calls": 64,
+        "logical_model_requests": 125,
+        "raw_official_passed": 2,
+        "strict_passed": 0,
+        "empty_turn_compliant": 1,
+        "forced_episodes": 1,
+        "context_failures": 0,
+        "skill_invocations": 2,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 17,
+        "turns": 32,
+        "invalid_decisions": 0,
+        "blocked_decisions": 3,
+        "failed_actual_tool_calls": 11,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 2,
+          "empty_turn_noncompliance": 2,
+          "multi_turn:empty_turn_model_response": 2,
+          "budget_forced_stop": 1
+        }
+      }
+    },
+    "TradingBot": {
+      "baseline": {
+        "n": 2,
+        "passed": 1,
+        "percent": 50.0,
+        "wilson_95_descriptive": [
+          9.45,
+          90.55
+        ],
+        "tool_calls": 28,
+        "logical_model_requests": 52,
+        "raw_official_passed": 1,
+        "strict_passed": 0,
+        "empty_turn_compliant": 0,
+        "forced_episodes": 0,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 6,
+        "turns": 10,
+        "invalid_decisions": 0,
+        "blocked_decisions": 3,
+        "failed_actual_tool_calls": 1,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 1,
+          "empty_turn_noncompliance": 1
+        }
+      },
+      "skills": {
+        "n": 2,
+        "passed": 1,
+        "percent": 50.0,
+        "wilson_95_descriptive": [
+          9.45,
+          90.55
+        ],
+        "tool_calls": 28,
+        "logical_model_requests": 52,
+        "raw_official_passed": 1,
+        "strict_passed": 0,
+        "empty_turn_compliant": 0,
+        "forced_episodes": 0,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 6,
+        "turns": 10,
+        "invalid_decisions": 0,
+        "blocked_decisions": 3,
+        "failed_actual_tool_calls": 1,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 1,
+          "empty_turn_noncompliance": 1
+        }
+      }
+    },
+    "TravelAPI": {
+      "baseline": {
+        "n": 16,
+        "passed": 3,
+        "percent": 18.75,
+        "wilson_95_descriptive": [
+          6.59,
+          43.01
+        ],
+        "tool_calls": 129,
+        "logical_model_requests": 271,
+        "raw_official_passed": 3,
+        "strict_passed": 1,
+        "empty_turn_compliant": 5,
+        "forced_episodes": 4,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 25,
+        "turns": 82,
+        "invalid_decisions": 0,
+        "blocked_decisions": 8,
+        "failed_actual_tool_calls": 22,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "empty_turn_noncompliance": 2,
+          "strict_pass": 1,
+          "multi_turn:execution_response_mismatch": 2,
+          "multi_turn:empty_turn_model_response": 1,
+          "budget_forced_stop": 4
+        }
+      },
+      "skills": {
+        "n": 16,
+        "passed": 4,
+        "percent": 25.0,
+        "wilson_95_descriptive": [
+          10.18,
+          49.5
+        ],
+        "tool_calls": 135,
+        "logical_model_requests": 277,
+        "raw_official_passed": 4,
+        "strict_passed": 1,
+        "empty_turn_compliant": 4,
+        "forced_episodes": 3,
+        "context_failures": 0,
+        "skill_invocations": 3,
+        "skill_target_returns": 1,
+        "correct_prefix_turns": 31,
+        "turns": 82,
+        "invalid_decisions": 0,
+        "blocked_decisions": 5,
+        "failed_actual_tool_calls": 24,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 6,
+          "empty_turn_noncompliance": 3,
+          "strict_pass": 1,
+          "multi_turn:execution_response_mismatch": 2,
+          "multi_turn:empty_turn_model_response": 1,
+          "budget_forced_stop": 3
+        }
+      }
+    },
+    "TwitterAPI": {
+      "baseline": {
+        "n": 9,
+        "passed": 2,
+        "percent": 22.22,
+        "wilson_95_descriptive": [
+          6.32,
+          54.74
+        ],
+        "tool_calls": 73,
+        "logical_model_requests": 138,
+        "raw_official_passed": 2,
+        "strict_passed": 1,
+        "empty_turn_compliant": 5,
+        "forced_episodes": 4,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 8,
+        "turns": 42,
+        "invalid_decisions": 0,
+        "blocked_decisions": 6,
+        "failed_actual_tool_calls": 22,
+        "failures": {
+          "budget_forced_stop": 4,
+          "strict_pass": 1,
+          "empty_turn_noncompliance": 1,
+          "multi_turn:execution_response_mismatch": 1,
+          "multi_turn:instance_state_mismatch": 2
+        }
+      },
+      "skills": {
+        "n": 9,
+        "passed": 2,
+        "percent": 22.22,
+        "wilson_95_descriptive": [
+          6.32,
+          54.74
+        ],
+        "tool_calls": 73,
+        "logical_model_requests": 125,
+        "raw_official_passed": 2,
+        "strict_passed": 1,
+        "empty_turn_compliant": 5,
+        "forced_episodes": 5,
+        "context_failures": 0,
+        "skill_invocations": 2,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 7,
+        "turns": 42,
+        "invalid_decisions": 0,
+        "blocked_decisions": 6,
+        "failed_actual_tool_calls": 24,
+        "failures": {
+          "budget_forced_stop": 5,
+          "strict_pass": 1,
+          "empty_turn_noncompliance": 1,
+          "multi_turn:execution_response_mismatch": 1,
+          "multi_turn:instance_state_mismatch": 1
+        }
+      }
+    },
+    "VehicleControlAPI": {
+      "baseline": {
+        "n": 14,
+        "passed": 3,
+        "percent": 21.43,
+        "wilson_95_descriptive": [
+          7.57,
+          47.59
+        ],
+        "tool_calls": 157,
+        "logical_model_requests": 266,
+        "raw_official_passed": 3,
+        "strict_passed": 0,
+        "empty_turn_compliant": 1,
+        "forced_episodes": 5,
+        "context_failures": 0,
+        "skill_invocations": 0,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 18,
+        "turns": 61,
+        "invalid_decisions": 0,
+        "blocked_decisions": 5,
+        "failed_actual_tool_calls": 25,
+        "failures": {
+          "budget_forced_stop": 5,
+          "multi_turn:instance_state_mismatch": 6,
+          "empty_turn_noncompliance": 3
+        }
+      },
+      "skills": {
+        "n": 14,
+        "passed": 3,
+        "percent": 21.43,
+        "wilson_95_descriptive": [
+          7.57,
+          47.59
+        ],
+        "tool_calls": 164,
+        "logical_model_requests": 234,
+        "raw_official_passed": 3,
+        "strict_passed": 0,
+        "empty_turn_compliant": 1,
+        "forced_episodes": 6,
+        "context_failures": 0,
+        "skill_invocations": 10,
+        "skill_target_returns": 0,
+        "correct_prefix_turns": 16,
+        "turns": 61,
+        "invalid_decisions": 0,
+        "blocked_decisions": 5,
+        "failed_actual_tool_calls": 39,
+        "failures": {
+          "multi_turn:instance_state_mismatch": 5,
+          "budget_forced_stop": 6,
+          "empty_turn_noncompliance": 3
+        }
+      }
+    }
+  },
+  "full_skill_cases": [
+    {
+      "id": "multi_turn_miss_param_85",
+      "baseline_ok": false,
+      "skills_ok": false,
+      "baseline_strict": false,
+      "skills_strict": false,
+      "recoveries": [
+        {
+          "turn": 0,
+          "at_step": 2,
+          "resume_main": true,
+          "pending_goals": [
+            "I’m planning a trip that starts from Rivermist, and I need to see if my current fuel situation will get me there. Could you work out the distance?"
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "eac5ff375942c1d119de",
+          "calls": [
+            "get_zipcode_based_on_city(city='83214')",
+            "get_zipcode_based_on_city(city='83214')",
+            "estimate_distance(cityA='00000',cityB='00000')"
+          ],
+          "trace": [
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "83214"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "83214"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "estimate_distance",
+              "args": {
+                "cityA": "00000",
+                "cityB": "00000"
+              },
+              "feedback": "{\"error\": \"distance not found in database.\"}",
+              "value": {
+                "error": "distance not found in database."
+              },
+              "error": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi_turn_miss_param_99",
+      "baseline_ok": false,
+      "skills_ok": false,
+      "baseline_strict": false,
+      "skills_strict": false,
+      "recoveries": [
+        {
+          "turn": 0,
+          "at_step": 1,
+          "resume_main": true,
+          "pending_goals": [
+            "I'm planning a road trip to the Grand Canyon. You could assist me in determining whether my vehicle has sufficient fuel for this journey, please? If it is not sufficient, fill the fuel tank completely."
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "eac5ff375942c1d119de",
+          "calls": [
+            "get_zipcode_based_on_city(city='85135')",
+            "get_zipcode_based_on_city(city='85101')",
+            "estimate_distance(cityA='00000',cityB='00000')"
+          ],
+          "trace": [
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "85135"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "85101"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "estimate_distance",
+              "args": {
+                "cityA": "00000",
+                "cityB": "00000"
+              },
+              "feedback": "{\"error\": \"distance not found in database.\"}",
+              "value": {
+                "error": "distance not found in database."
+              },
+              "error": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi_turn_miss_param_152",
+      "baseline_ok": true,
+      "skills_ok": true,
+      "baseline_strict": false,
+      "skills_strict": false,
+      "recoveries": [
+        {
+          "turn": 2,
+          "at_step": 2,
+          "resume_main": true,
+          "pending_goals": [
+            "Oh the flight planned for London on the 15th is no longer necessary. I require the cancellation of this booking immediately."
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "8ec0bda282ede1268076",
+          "calls": [
+            "get_nearest_airport_by_city(location='LHR')",
+            "get_nearest_airport_by_city(location='LHR')",
+            "get_flight_cost(travel_from='Unknown',travel_to='Unknown',travel_date='2026-11-15',travel_class='first')"
+          ],
+          "trace": [
+            {
+              "tool": "get_nearest_airport_by_city",
+              "args": {
+                "location": "LHR"
+              },
+              "feedback": "{\"nearest_airport\": \"Unknown\"}",
+              "value": {
+                "nearest_airport": "Unknown"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_nearest_airport_by_city",
+              "args": {
+                "location": "LHR"
+              },
+              "feedback": "{\"nearest_airport\": \"Unknown\"}",
+              "value": {
+                "nearest_airport": "Unknown"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_flight_cost",
+              "args": {
+                "travel_from": "Unknown",
+                "travel_to": "Unknown",
+                "travel_date": "2026-11-15",
+                "travel_class": "first"
+              },
+              "feedback": "Error during execution: No available route for the given airports.",
+              "value": "Error during execution: No available route for the given airports.",
+              "error": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi_turn_miss_param_96",
+      "baseline_ok": true,
+      "skills_ok": true,
+      "baseline_strict": false,
+      "skills_strict": false,
+      "recoveries": [
+        {
+          "turn": 1,
+          "at_step": 3,
+          "resume_main": true,
+          "pending_goals": [
+            "I'm curating a road trip to the golden light of Rivermist. Could you craft an estimate of the travel distance and time? I'm keen to envision the extent of this journey."
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "eac5ff375942c1d119de",
+          "calls": [
+            "get_zipcode_based_on_city(city='83214')",
+            "get_zipcode_based_on_city(city='83214')",
+            "estimate_distance(cityA='00000',cityB='00000')"
+          ],
+          "trace": [
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "83214"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "83214"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "estimate_distance",
+              "args": {
+                "cityA": "00000",
+                "cityB": "00000"
+              },
+              "feedback": "{\"error\": \"distance not found in database.\"}",
+              "value": {
+                "error": "distance not found in database."
+              },
+              "error": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi_turn_miss_param_56",
+      "baseline_ok": false,
+      "skills_ok": false,
+      "baseline_strict": false,
+      "skills_strict": false,
+      "recoveries": [
+        {
+          "turn": 0,
+          "at_step": 2,
+          "resume_main": true,
+          "pending_goals": [
+            "I'm setting off on a road trip and my departure point is sunny San Francisco. Could you determine the distance to help me plan my fuel stops on the way?"
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "eac5ff375942c1d119de",
+          "calls": [
+            "get_zipcode_based_on_city(city='00000')",
+            "get_zipcode_based_on_city(city='00000')",
+            "estimate_distance(cityA='00000',cityB='00000')"
+          ],
+          "trace": [
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "00000"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "00000"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "estimate_distance",
+              "args": {
+                "cityA": "00000",
+                "cityB": "00000"
+              },
+              "feedback": "{\"error\": \"distance not found in database.\"}",
+              "value": {
+                "error": "distance not found in database."
+              },
+              "error": true
+            }
+          ]
+        },
+        {
+          "turn": 0,
+          "at_step": 7,
+          "resume_main": true,
+          "pending_goals": [
+            "I'm setting off on a road trip and my departure point is sunny San Francisco. Could you determine the distance to help me plan my fuel stops on the way?"
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "eac5ff375942c1d119de",
+          "calls": [
+            "get_zipcode_based_on_city(city='94016')",
+            "get_zipcode_based_on_city(city='00000')",
+            "estimate_distance(cityA='00000',cityB='00000')"
+          ],
+          "trace": [
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "94016"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "00000"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "estimate_distance",
+              "args": {
+                "cityA": "00000",
+                "cityB": "00000"
+              },
+              "feedback": "{\"error\": \"distance not found in database.\"}",
+              "value": {
+                "error": "distance not found in database."
+              },
+              "error": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi_turn_miss_param_77",
+      "baseline_ok": false,
+      "skills_ok": false,
+      "baseline_strict": false,
+      "skills_strict": false,
+      "recoveries": [
+        {
+          "turn": 0,
+          "at_step": 1,
+          "resume_main": true,
+          "pending_goals": [
+            "Before I set off for Stonebrook to uncover family history, I need to determine the road distance for my genealogy exploration."
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "eac5ff375942c1d119de",
+          "calls": [
+            "get_zipcode_based_on_city(city='12345')",
+            "get_zipcode_based_on_city(city='67890')",
+            "estimate_distance(cityA='00000',cityB='00000')"
+          ],
+          "trace": [
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "12345"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "67890"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "estimate_distance",
+              "args": {
+                "cityA": "00000",
+                "cityB": "00000"
+              },
+              "feedback": "{\"error\": \"distance not found in database.\"}",
+              "value": {
+                "error": "distance not found in database."
+              },
+              "error": true
+            }
+          ]
+        },
+        {
+          "turn": 0,
+          "at_step": 6,
+          "resume_main": true,
+          "pending_goals": [
+            "Before I set off for Stonebrook to uncover family history, I need to determine the road distance for my genealogy exploration."
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "eac5ff375942c1d119de",
+          "calls": [
+            "get_zipcode_based_on_city(city='74532')",
+            "get_zipcode_based_on_city(city='67890')",
+            "estimate_distance(cityA='00000',cityB='00000')"
+          ],
+          "trace": [
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "74532"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "67890"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "estimate_distance",
+              "args": {
+                "cityA": "00000",
+                "cityB": "00000"
+              },
+              "feedback": "{\"error\": \"distance not found in database.\"}",
+              "value": {
+                "error": "distance not found in database."
+              },
+              "error": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi_turn_miss_param_166",
+      "baseline_ok": false,
+      "skills_ok": true,
+      "baseline_strict": false,
+      "skills_strict": false,
+      "recoveries": [
+        {
+          "turn": 0,
+          "at_step": 1,
+          "resume_main": true,
+          "pending_goals": [
+            "I'm setting sail on an adventure from Crescent Hollow to Rivermist and need the scoop on flight costs for my journey. My takeoff is scheduled for 2026-07-15, and luxury's the name of the game, so I'll be in business class."
+          ],
+          "recovery_status": "returned",
+          "target_result": {
+            "travel_cost_list": [
+              560.0
+            ]
+          },
+          "applied": true,
+          "skill": "8ec0bda282ede1268076",
+          "calls": [
+            "get_nearest_airport_by_city(location='Crescent Hollow')",
+            "get_nearest_airport_by_city(location='Rivermist')",
+            "get_flight_cost(travel_from='CRH',travel_to='RMS',travel_date='2026-07-15',travel_class='business')"
+          ],
+          "trace": [
+            {
+              "tool": "get_nearest_airport_by_city",
+              "args": {
+                "location": "Crescent Hollow"
+              },
+              "feedback": "{\"nearest_airport\": \"CRH\"}",
+              "value": {
+                "nearest_airport": "CRH"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_nearest_airport_by_city",
+              "args": {
+                "location": "Rivermist"
+              },
+              "feedback": "{\"nearest_airport\": \"RMS\"}",
+              "value": {
+                "nearest_airport": "RMS"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_flight_cost",
+              "args": {
+                "travel_from": "CRH",
+                "travel_to": "RMS",
+                "travel_date": "2026-07-15",
+                "travel_class": "business"
+              },
+              "feedback": "{\"travel_cost_list\": [560.0]}",
+              "value": {
+                "travel_cost_list": [
+                  560.0
+                ]
+              },
+              "error": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi_turn_miss_param_71",
+      "baseline_ok": false,
+      "skills_ok": false,
+      "baseline_strict": false,
+      "skills_strict": false,
+      "recoveries": [
+        {
+          "turn": 0,
+          "at_step": 1,
+          "resume_main": true,
+          "pending_goals": [
+            "Using my vehicle's system, estimate the distance to Stonebrook."
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "eac5ff375942c1d119de",
+          "calls": [
+            "get_zipcode_based_on_city(city='12345')",
+            "get_zipcode_based_on_city(city='67890')",
+            "estimate_distance(cityA='00000',cityB='00000')"
+          ],
+          "trace": [
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "12345"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "67890"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "estimate_distance",
+              "args": {
+                "cityA": "00000",
+                "cityB": "00000"
+              },
+              "feedback": "{\"error\": \"distance not found in database.\"}",
+              "value": {
+                "error": "distance not found in database."
+              },
+              "error": true
+            }
+          ]
+        },
+        {
+          "turn": 0,
+          "at_step": 6,
+          "resume_main": true,
+          "pending_goals": [
+            "Using my vehicle's system, estimate the distance to Stonebrook."
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "eac5ff375942c1d119de",
+          "calls": [
+            "get_zipcode_based_on_city(city='74532')",
+            "get_zipcode_based_on_city(city='12345')",
+            "estimate_distance(cityA='00000',cityB='00000')"
+          ],
+          "trace": [
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "74532"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "12345"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "estimate_distance",
+              "args": {
+                "cityA": "00000",
+                "cityB": "00000"
+              },
+              "feedback": "{\"error\": \"distance not found in database.\"}",
+              "value": {
+                "error": "distance not found in database."
+              },
+              "error": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multi_turn_miss_param_193",
+      "baseline_ok": false,
+      "skills_ok": false,
+      "baseline_strict": false,
+      "skills_strict": false,
+      "recoveries": [
+        {
+          "turn": 0,
+          "at_step": 3,
+          "resume_main": true,
+          "pending_goals": [
+            "Imagine you've meticulously planned a surprise getaway to the Maldives, brimming with excitement to ensure each detail unfolds seamlessly. Your first step is securing your travel account access; kindly authenticate with your credentials. My access token of abc123xyz, a client ID of my_client_id, a client secret of my_client_secret, and a refresh token of my_refresh_token. The grant type should be set to read_write, and the user's first name is Michael, with the last name being Thompson"
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "8ec0bda282ede1268076",
+          "calls": [
+            "get_nearest_airport_by_city(location='Unknown')",
+            "get_nearest_airport_by_city(location='Maldives')",
+            "get_flight_cost(travel_from='Unknown',travel_to='Unknown',travel_date='2023-10-15',travel_class='economy')"
+          ],
+          "trace": [
+            {
+              "tool": "get_nearest_airport_by_city",
+              "args": {
+                "location": "Unknown"
+              },
+              "feedback": "{\"nearest_airport\": \"Unknown\"}",
+              "value": {
+                "nearest_airport": "Unknown"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_nearest_airport_by_city",
+              "args": {
+                "location": "Maldives"
+              },
+              "feedback": "{\"nearest_airport\": \"Unknown\"}",
+              "value": {
+                "nearest_airport": "Unknown"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_flight_cost",
+              "args": {
+                "travel_from": "Unknown",
+                "travel_to": "Unknown",
+                "travel_date": "2023-10-15",
+                "travel_class": "economy"
+              },
+              "feedback": "Error during execution: No available route for the given airports.",
+              "value": "Error during execution: No available route for the given airports.",
+              "error": true
+            }
+          ]
+        },
+        {
+          "turn": 0,
+          "at_step": 8,
+          "resume_main": true,
+          "pending_goals": [
+            "Imagine you've meticulously planned a surprise getaway to the Maldives, brimming with excitement to ensure each detail unfolds seamlessly. Your first step is securing your travel account access; kindly authenticate with your credentials. My access token of abc123xyz, a client ID of my_client_id, a client secret of my_client_secret, and a refresh token of my_refresh_token. The grant type should be set to read_write, and the user's first name is Michael, with the last name being Thompson"
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "8ec0bda282ede1268076",
+          "calls": [],
+          "trace": []
+        }
+      ]
+    },
+    {
+      "id": "multi_turn_miss_param_57",
+      "baseline_ok": true,
+      "skills_ok": true,
+      "baseline_strict": false,
+      "skills_strict": false,
+      "recoveries": [
+        {
+          "turn": 0,
+          "at_step": 2,
+          "resume_main": true,
+          "pending_goals": [
+            "I've been thinking of visiting my friend for a while now, but I'm not sure how far it is from here in Crescent Hollow. Can you help me figure this out so I can plan my trip accordingly?"
+          ],
+          "recovery_status": "failed",
+          "target_result": null,
+          "applied": true,
+          "skill": "eac5ff375942c1d119de",
+          "calls": [
+            "get_zipcode_based_on_city(city='69238')",
+            "get_zipcode_based_on_city(city='69238')",
+            "estimate_distance(cityA='00000',cityB='00000')"
+          ],
+          "trace": [
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "69238"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "get_zipcode_based_on_city",
+              "args": {
+                "city": "69238"
+              },
+              "feedback": "{\"zipcode\": \"00000\"}",
+              "value": {
+                "zipcode": "00000"
+              },
+              "error": false
+            },
+            {
+              "tool": "estimate_distance",
+              "args": {
+                "cityA": "00000",
+                "cityB": "00000"
+              },
+              "feedback": "{\"error\": \"distance not found in database.\"}",
+              "value": {
+                "error": "distance not found in database."
+              },
+              "error": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "full_skill_coverage": {
+    "tasks_with_actual_skill_execution": 10,
+    "tasks_with_matched_recovery_hook": 10,
+    "tasks_total": 40
+  },
+  "phase_cost": {
+    "local": {
+      "logical_requests": 678,
+      "new_inferences": 678,
+      "generated_tokens": 27548,
+      "inference_seconds": 1295.6918399999977
+    },
+    "full": {
+      "logical_requests": 1406,
+      "new_inferences": 805,
+      "generated_tokens": 23108,
+      "inference_seconds": 1827.9364599999983
+    }
+  }
+}
