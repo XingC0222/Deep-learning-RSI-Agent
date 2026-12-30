@@ -1,0 +1,43 @@
+{
+  "before": {
+    "E18/0": "approve",
+    "E63/0": "login",
+    "E63/1": "read",
+    "E27/0": "inventory",
+    "E27/1": "approve",
+    "E41/0": "read"
+  },
+  "frozen": {
+    "E18/0": "approve",
+    "E63/0": "login",
+    "E63/1": "read",
+    "E27/0": "inventory",
+    "E27/1": "approve",
+    "E41/0": "read"
+  },
+  "discard": {
+    "E18/0": "approve",
+    "E63/0": "login",
+    "E63/1": "read",
+    "E41/0": "read"
+  },
+  "empty": {},
+  "reset": {
+    "E18/0": "approve",
+    "E27/0": "read",
+    "E27/1": "inventory",
+    "E27/2": "approve",
+    "E41/0": "read",
+    "E63/0": "login",
+    "E63/1": "read"
+  },
+  "repair": {
+    "E18/0": "approve",
+    "E63/0": "login",
+    "E63/1": "read",
+    "E41/0": "read",
+    "E27/0": "read",
+    "E27/1": "inventory",
+    "E27/2": "approve"
+  }
+}
