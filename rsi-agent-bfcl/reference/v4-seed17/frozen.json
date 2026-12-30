@@ -1,0 +1,94 @@
+{
+  "library": {
+    "eac5ff375942c1d119de": {
+      "id": "eac5ff375942c1d119de",
+      "target": "estimate_distance",
+      "trigger": {
+        "tool": "estimate_distance",
+        "kind": "tool_error",
+        "pattern": "distance not found in database."
+      },
+      "program": {
+        "steps": [
+          {
+            "tool": "get_zipcode_based_on_city",
+            "args": {
+              "city": "input.cityA"
+            }
+          },
+          {
+            "tool": "get_zipcode_based_on_city",
+            "args": {
+              "city": "input.cityB"
+            }
+          },
+          {
+            "tool": "estimate_distance",
+            "args": {
+              "cityA": "step0.zipcode",
+              "cityB": "step1.zipcode"
+            }
+          }
+        ]
+      },
+      "source_case": "v4_distance_030",
+      "round": 1,
+      "version": 1
+    },
+    "8ec0bda282ede1268076": {
+      "id": "8ec0bda282ede1268076",
+      "target": "get_flight_cost",
+      "trigger": {
+        "tool": "get_flight_cost",
+        "kind": "tool_error",
+        "pattern": "error during execution: no available route for the given airports."
+      },
+      "program": {
+        "steps": [
+          {
+            "tool": "get_nearest_airport_by_city",
+            "args": {
+              "location": "input.travel_from"
+            }
+          },
+          {
+            "tool": "get_nearest_airport_by_city",
+            "args": {
+              "location": "input.travel_to"
+            }
+          },
+          {
+            "tool": "get_flight_cost",
+            "args": {
+              "travel_from": "step0.nearest_airport",
+              "travel_to": "step1.nearest_airport",
+              "travel_date": "input.travel_date",
+              "travel_class": "input.travel_class"
+            }
+          }
+        ]
+      },
+      "source_case": "v4_flight_251",
+      "round": 2,
+      "version": 1
+    }
+  },
+  "sources": {
+    "benchmark.py": "8b9b2dfcdfe21f859d82b606bbfcb25f9efe2de2910ed41e0e16da8a24322b48",
+    "backend.py": "8a0fecfc98542304344b246421f0ce8a3293e3168a0d0cc02480400d1feb22fb",
+    "v2_actor.py": "702f1d756f2bc7c8acb4c8870a643fc8d91ffbe3c79a32620c8fecc6cc8270cf",
+    "v2_memory.py": "a7d2f711550e44eeb434a4c8941d8710a71f3563ce73c092aa2ece5c389d2023",
+    "v2_design.py": "ed11eb35a8777f66cdb112de6fffdf5ff4c2d417aed4ed8c39c824a9369ce3d4",
+    "actor.py": "ef0acc8de655959701537b505c6c4df0e0cf24c74d3dd321f0cc4d305efbe3fa",
+    "design.py": "ec71c858708819cdcf70fda117d35501a27388b97fcda87cd2c9f8f5bd46700c",
+    "v3_controls.py": "9bb7af8f6821331e6a4fb1f01748b7b3d9d59b8d4935d0a4139e093d298cbd9f",
+    "v3_memory.py": "6f8979a1ae4caca3c22548de37b490a2134abc183e74cf77cf452151226f913d",
+    "v3_client.py": "102818922f8620837505d1cd41a195194e99d32fb3103ae89f51febd5823977e",
+    "v4_env.py": "6f5c2630b924773b405b1910a9d9cb2ceddc00e485998c271e9a2529d52e488f",
+    "v4_skill.py": "47a263d55d073a7b76376af9f54b5e511312cf050afbbe64c04b824464d67242",
+    "v4_agent.py": "433ac93f9b0cfb7ea8b9c50bd370d24aec2106703f2d7319104cb3b22ba112e2",
+    "v4_experiment.py": "63b0dd7a86a9e3f251faa2478d668f69f14a088be0ce2ed740af89916afb4e4e"
+  },
+  "protocol_sha256": "cc7b502c67eac0b8a0af449ed88fd6ca5dbf30f4dc107880c0154ce978191ba3",
+  "cases_sha256": "a64295a976065ef9282b659607fd86cf734a1a04cb080b1991a83f072317e230"
+}

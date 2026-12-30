@@ -1,0 +1,495 @@
+{
+  "events": [
+    {
+      "round": 1,
+      "family": "distance",
+      "source_attempts": [
+        {
+          "id": "v4_distance_030",
+          "policy": "react",
+          "correct": true,
+          "recovered": true
+        }
+      ],
+      "program": {
+        "steps": [
+          {
+            "tool": "get_zipcode_based_on_city",
+            "args": {
+              "city": "input.cityA"
+            }
+          },
+          {
+            "tool": "get_zipcode_based_on_city",
+            "args": {
+              "city": "input.cityB"
+            }
+          },
+          {
+            "tool": "estimate_distance",
+            "args": {
+              "cityA": "step0.zipcode",
+              "cityB": "step1.zipcode"
+            }
+          }
+        ]
+      },
+      "change": {
+        "action": "add",
+        "id": "eac5ff375942c1d119de",
+        "old": null,
+        "new": {
+          "id": "eac5ff375942c1d119de",
+          "target": "estimate_distance",
+          "trigger": {
+            "tool": "estimate_distance",
+            "kind": "tool_error",
+            "pattern": "distance not found in database."
+          },
+          "program": {
+            "steps": [
+              {
+                "tool": "get_zipcode_based_on_city",
+                "args": {
+                  "city": "input.cityA"
+                }
+              },
+              {
+                "tool": "get_zipcode_based_on_city",
+                "args": {
+                  "city": "input.cityB"
+                }
+              },
+              {
+                "tool": "estimate_distance",
+                "args": {
+                  "cityA": "step0.zipcode",
+                  "cityB": "step1.zipcode"
+                }
+              }
+            ]
+          },
+          "source_case": "v4_distance_030",
+          "round": 1,
+          "version": 1
+        },
+        "program_sha256": "14b89fab8ff910c3331bbcc76fe7b8a21717239cf4e801fe0047498a7b1dc104"
+      },
+      "source_case": "v4_distance_030",
+      "source_policy": "react",
+      "gate": {
+        "accept": true,
+        "gained": [],
+        "lost": [],
+        "saved_model_calls": 5,
+        "saved_tool_calls": 0,
+        "new_false_successes": 0,
+        "state_violation": false,
+        "activated_changed_cases": [
+          "v4_distance_034",
+          "v4_distance_037",
+          "v4_distance_017"
+        ],
+        "reason": "efficiency"
+      },
+      "candidate_validation": {
+        "n": 7,
+        "recoverable_n": 5,
+        "recovered": 3,
+        "negative_n": 2,
+        "negative_correct": 2,
+        "correct": 5,
+        "false_successes": 0,
+        "state_changes": 0,
+        "tool_calls": 24,
+        "model_calls": 7,
+        "skill_cases": 3
+      },
+      "inherited_learning": {
+        "n": 7,
+        "recoverable_n": 5,
+        "recovered": 4,
+        "negative_n": 2,
+        "negative_correct": 1,
+        "correct": 5,
+        "false_successes": 0,
+        "state_changes": 0,
+        "tool_calls": 15,
+        "model_calls": 6,
+        "skill_cases": 3
+      }
+    },
+    {
+      "round": 2,
+      "family": "flight",
+      "source_attempts": [
+        {
+          "id": "v4_flight_251",
+          "policy": "react",
+          "correct": true,
+          "recovered": true
+        },
+        {
+          "id": "v4_flight_251",
+          "policy": "ephemeral",
+          "correct": true,
+          "recovered": true
+        }
+      ],
+      "abstraction_errors": [
+        "An argument cannot be bound without memorizing a literal"
+      ],
+      "program": {
+        "steps": [
+          {
+            "tool": "get_nearest_airport_by_city",
+            "args": {
+              "location": "input.travel_from"
+            }
+          },
+          {
+            "tool": "get_nearest_airport_by_city",
+            "args": {
+              "location": "input.travel_to"
+            }
+          },
+          {
+            "tool": "get_flight_cost",
+            "args": {
+              "travel_from": "step0.nearest_airport",
+              "travel_to": "step1.nearest_airport",
+              "travel_date": "input.travel_date",
+              "travel_class": "input.travel_class"
+            }
+          }
+        ]
+      },
+      "change": {
+        "action": "add",
+        "id": "8ec0bda282ede1268076",
+        "old": null,
+        "new": {
+          "id": "8ec0bda282ede1268076",
+          "target": "get_flight_cost",
+          "trigger": {
+            "tool": "get_flight_cost",
+            "kind": "tool_error",
+            "pattern": "error during execution: no available route for the given airports."
+          },
+          "program": {
+            "steps": [
+              {
+                "tool": "get_nearest_airport_by_city",
+                "args": {
+                  "location": "input.travel_from"
+                }
+              },
+              {
+                "tool": "get_nearest_airport_by_city",
+                "args": {
+                  "location": "input.travel_to"
+                }
+              },
+              {
+                "tool": "get_flight_cost",
+                "args": {
+                  "travel_from": "step0.nearest_airport",
+                  "travel_to": "step1.nearest_airport",
+                  "travel_date": "input.travel_date",
+                  "travel_class": "input.travel_class"
+                }
+              }
+            ]
+          },
+          "source_case": "v4_flight_251",
+          "round": 2,
+          "version": 1
+        },
+        "program_sha256": "7cf2e4c0e75c65456b7b9c9251c0ff46b10d44eb3d00e85bb94795d5e4b1fdb1"
+      },
+      "source_case": "v4_flight_251",
+      "source_policy": "ephemeral",
+      "gate": {
+        "accept": true,
+        "gained": [
+          "v4_flight_076",
+          "v4_flight_044"
+        ],
+        "lost": [],
+        "saved_model_calls": 3,
+        "saved_tool_calls": 1,
+        "new_false_successes": 0,
+        "state_violation": false,
+        "activated_changed_cases": [
+          "v4_flight_076",
+          "v4_flight_044",
+          "v4_flight_170",
+          "v4_flight_122"
+        ],
+        "reason": "accuracy"
+      },
+      "candidate_validation": {
+        "n": 7,
+        "recoverable_n": 5,
+        "recovered": 5,
+        "negative_n": 2,
+        "negative_correct": 2,
+        "correct": 7,
+        "false_successes": 0,
+        "state_changes": 0,
+        "tool_calls": 21,
+        "model_calls": 0,
+        "skill_cases": 7
+      },
+      "inherited_learning": {
+        "n": 7,
+        "recoverable_n": 5,
+        "recovered": 5,
+        "negative_n": 2,
+        "negative_correct": 2,
+        "correct": 7,
+        "false_successes": 0,
+        "state_changes": 0,
+        "tool_calls": 21,
+        "model_calls": 0,
+        "skill_cases": 7
+      }
+    }
+  ],
+  "history": [
+    {
+      "round": 0,
+      "validation": {
+        "n": 7,
+        "recoverable_n": 5,
+        "recovered": 3,
+        "negative_n": 2,
+        "negative_correct": 2,
+        "correct": 5,
+        "false_successes": 0,
+        "state_changes": 0,
+        "tool_calls": 24,
+        "model_calls": 12,
+        "skill_cases": 0
+      },
+      "library": {}
+    },
+    {
+      "round": 1,
+      "validation": {
+        "n": 7,
+        "recoverable_n": 5,
+        "recovered": 3,
+        "negative_n": 2,
+        "negative_correct": 2,
+        "correct": 5,
+        "false_successes": 0,
+        "state_changes": 0,
+        "tool_calls": 24,
+        "model_calls": 7,
+        "skill_cases": 3
+      },
+      "library": {
+        "eac5ff375942c1d119de": {
+          "id": "eac5ff375942c1d119de",
+          "target": "estimate_distance",
+          "trigger": {
+            "tool": "estimate_distance",
+            "kind": "tool_error",
+            "pattern": "distance not found in database."
+          },
+          "program": {
+            "steps": [
+              {
+                "tool": "get_zipcode_based_on_city",
+                "args": {
+                  "city": "input.cityA"
+                }
+              },
+              {
+                "tool": "get_zipcode_based_on_city",
+                "args": {
+                  "city": "input.cityB"
+                }
+              },
+              {
+                "tool": "estimate_distance",
+                "args": {
+                  "cityA": "step0.zipcode",
+                  "cityB": "step1.zipcode"
+                }
+              }
+            ]
+          },
+          "source_case": "v4_distance_030",
+          "round": 1,
+          "version": 1
+        }
+      }
+    },
+    {
+      "round": 2,
+      "validation": {
+        "n": 7,
+        "recoverable_n": 5,
+        "recovered": 5,
+        "negative_n": 2,
+        "negative_correct": 2,
+        "correct": 7,
+        "false_successes": 0,
+        "state_changes": 0,
+        "tool_calls": 21,
+        "model_calls": 0,
+        "skill_cases": 7
+      },
+      "library": {
+        "eac5ff375942c1d119de": {
+          "id": "eac5ff375942c1d119de",
+          "target": "estimate_distance",
+          "trigger": {
+            "tool": "estimate_distance",
+            "kind": "tool_error",
+            "pattern": "distance not found in database."
+          },
+          "program": {
+            "steps": [
+              {
+                "tool": "get_zipcode_based_on_city",
+                "args": {
+                  "city": "input.cityA"
+                }
+              },
+              {
+                "tool": "get_zipcode_based_on_city",
+                "args": {
+                  "city": "input.cityB"
+                }
+              },
+              {
+                "tool": "estimate_distance",
+                "args": {
+                  "cityA": "step0.zipcode",
+                  "cityB": "step1.zipcode"
+                }
+              }
+            ]
+          },
+          "source_case": "v4_distance_030",
+          "round": 1,
+          "version": 1
+        },
+        "8ec0bda282ede1268076": {
+          "id": "8ec0bda282ede1268076",
+          "target": "get_flight_cost",
+          "trigger": {
+            "tool": "get_flight_cost",
+            "kind": "tool_error",
+            "pattern": "error during execution: no available route for the given airports."
+          },
+          "program": {
+            "steps": [
+              {
+                "tool": "get_nearest_airport_by_city",
+                "args": {
+                  "location": "input.travel_from"
+                }
+              },
+              {
+                "tool": "get_nearest_airport_by_city",
+                "args": {
+                  "location": "input.travel_to"
+                }
+              },
+              {
+                "tool": "get_flight_cost",
+                "args": {
+                  "travel_from": "step0.nearest_airport",
+                  "travel_to": "step1.nearest_airport",
+                  "travel_date": "input.travel_date",
+                  "travel_class": "input.travel_class"
+                }
+              }
+            ]
+          },
+          "source_case": "v4_flight_251",
+          "round": 2,
+          "version": 1
+        }
+      }
+    }
+  ],
+  "library": {
+    "eac5ff375942c1d119de": {
+      "id": "eac5ff375942c1d119de",
+      "target": "estimate_distance",
+      "trigger": {
+        "tool": "estimate_distance",
+        "kind": "tool_error",
+        "pattern": "distance not found in database."
+      },
+      "program": {
+        "steps": [
+          {
+            "tool": "get_zipcode_based_on_city",
+            "args": {
+              "city": "input.cityA"
+            }
+          },
+          {
+            "tool": "get_zipcode_based_on_city",
+            "args": {
+              "city": "input.cityB"
+            }
+          },
+          {
+            "tool": "estimate_distance",
+            "args": {
+              "cityA": "step0.zipcode",
+              "cityB": "step1.zipcode"
+            }
+          }
+        ]
+      },
+      "source_case": "v4_distance_030",
+      "round": 1,
+      "version": 1
+    },
+    "8ec0bda282ede1268076": {
+      "id": "8ec0bda282ede1268076",
+      "target": "get_flight_cost",
+      "trigger": {
+        "tool": "get_flight_cost",
+        "kind": "tool_error",
+        "pattern": "error during execution: no available route for the given airports."
+      },
+      "program": {
+        "steps": [
+          {
+            "tool": "get_nearest_airport_by_city",
+            "args": {
+              "location": "input.travel_from"
+            }
+          },
+          {
+            "tool": "get_nearest_airport_by_city",
+            "args": {
+              "location": "input.travel_to"
+            }
+          },
+          {
+            "tool": "get_flight_cost",
+            "args": {
+              "travel_from": "step0.nearest_airport",
+              "travel_to": "step1.nearest_airport",
+              "travel_date": "input.travel_date",
+              "travel_class": "input.travel_class"
+            }
+          }
+        ]
+      },
+      "source_case": "v4_flight_251",
+      "round": 2,
+      "version": 1
+    }
+  }
+}
