@@ -1,0 +1,487 @@
+{
+  "acceptance_by_phase": {
+    "acquire": {
+      "gained": 17,
+      "saved_steps": 3,
+      "tied": 4
+    },
+    "adapt": {
+      "gained": 6
+    },
+    "rebuild": {
+      "gained": 16,
+      "saved_steps": 2,
+      "tied": 6
+    }
+  },
+  "acceptance_total": {
+    "gained": 39,
+    "saved_steps": 5,
+    "tied": 10
+  },
+  "descriptive": {
+    "cost_by_seed": {
+      "51001": {
+        "adapt": {
+          "calls": 214,
+          "candidates": 1,
+          "failed_sources": 2,
+          "policy_steps": 441,
+          "probe_steps": 129,
+          "probes": 24,
+          "solved_sources": 0,
+          "total_steps": 570
+        },
+        "rebuild": {
+          "calls": 215,
+          "candidates": 4,
+          "failed_sources": 3,
+          "policy_steps": 725,
+          "probe_steps": 154,
+          "probes": 29,
+          "solved_sources": 5,
+          "total_steps": 879
+        }
+      },
+      "51002": {
+        "adapt": {
+          "calls": 219,
+          "candidates": 1,
+          "failed_sources": 2,
+          "policy_steps": 453,
+          "probe_steps": 143,
+          "probes": 24,
+          "solved_sources": 0,
+          "total_steps": 596
+        },
+        "rebuild": {
+          "calls": 220,
+          "candidates": 4,
+          "failed_sources": 3,
+          "policy_steps": 748,
+          "probe_steps": 167,
+          "probes": 29,
+          "solved_sources": 5,
+          "total_steps": 915
+        }
+      },
+      "51003": {
+        "adapt": {
+          "calls": 221,
+          "candidates": 1,
+          "failed_sources": 2,
+          "policy_steps": 451,
+          "probe_steps": 133,
+          "probes": 24,
+          "solved_sources": 0,
+          "total_steps": 584
+        },
+        "rebuild": {
+          "calls": 201,
+          "candidates": 4,
+          "failed_sources": 2,
+          "policy_steps": 720,
+          "probe_steps": 160,
+          "probes": 29,
+          "solved_sources": 6,
+          "total_steps": 880
+        }
+      }
+    },
+    "paired_wording": {
+      "both": 92,
+      "goal_only": 3,
+      "neither": 1
+    },
+    "repair_advice": {
+      "followed": 408,
+      "requests": 168,
+      "steps": 408,
+      "steps_on_failed_requests": 0
+    },
+    "repair_vs_frozen": {
+      "gained": 96,
+      "lost": 0,
+      "repeated_stale_action": 96
+    },
+    "run4": {
+      "per_seed": {
+        "41001": {
+          "hint": 41,
+          "original": 40,
+          "sequence": 45,
+          "strict": 40
+        },
+        "41002": {
+          "hint": 40,
+          "original": 41,
+          "sequence": 47,
+          "strict": 44
+        }
+      },
+      "total": {
+        "hint": 81,
+        "original": 81,
+        "sequence": 92,
+        "strict": 84
+      }
+    },
+    "run5": {
+      "before": {
+        "all_n": 192,
+        "all_ok": 187,
+        "decrease_n": 52,
+        "decrease_ok": 47,
+        "increase_n": 140,
+        "increase_ok": 140,
+        "other_n": 96,
+        "other_ok": 91,
+        "stock_n": 96,
+        "stock_ok": 96
+      },
+      "discard": {
+        "all_n": 192,
+        "all_ok": 93,
+        "decrease_n": 52,
+        "decrease_ok": 47,
+        "increase_n": 140,
+        "increase_ok": 46,
+        "other_n": 96,
+        "other_ok": 91,
+        "stock_n": 96,
+        "stock_ok": 2
+      },
+      "empty": {
+        "all_n": 192,
+        "all_ok": 74,
+        "decrease_n": 52,
+        "decrease_ok": 34,
+        "increase_n": 140,
+        "increase_ok": 40,
+        "other_n": 96,
+        "other_ok": 72,
+        "stock_n": 96,
+        "stock_ok": 2
+      },
+      "frozen": {
+        "all_n": 192,
+        "all_ok": 91,
+        "decrease_n": 52,
+        "decrease_ok": 47,
+        "increase_n": 140,
+        "increase_ok": 44,
+        "other_n": 96,
+        "other_ok": 91,
+        "stock_n": 96,
+        "stock_ok": 0
+      },
+      "repair": {
+        "all_n": 192,
+        "all_ok": 187,
+        "decrease_n": 52,
+        "decrease_ok": 47,
+        "increase_n": 140,
+        "increase_ok": 140,
+        "other_n": 96,
+        "other_ok": 91,
+        "stock_n": 96,
+        "stock_ok": 96
+      },
+      "reset": {
+        "all_n": 192,
+        "all_ok": 187,
+        "decrease_n": 52,
+        "decrease_ok": 47,
+        "increase_n": 140,
+        "increase_ok": 140,
+        "other_n": 96,
+        "other_ok": 91,
+        "stock_n": 96,
+        "stock_ok": 96
+      }
+    },
+    "runs2_3": {
+      "losses_without_advice": [
+        "test-81971-027",
+        "test-81971-028",
+        "test-81971-012",
+        "test-20261228-032",
+        "test-20261228-030",
+        "test-20261228-037",
+        "test-20261228-011",
+        "test-20261228-036",
+        "test-20261228-028",
+        "test-20261228-035",
+        "test-20261228-004",
+        "test-20261228-003"
+      ],
+      "paired": {
+        "base": 56,
+        "gains": 8,
+        "losses": 15,
+        "memory": 60,
+        "n": 112,
+        "reminder": 67
+      }
+    }
+  },
+  "max_shortest_feasible_steps": 13,
+  "numeric": {
+    "cost_by_seed": {
+      "51001": {
+        "adapt": {
+          "calls": 211,
+          "candidates": 1,
+          "failed_sources": 2,
+          "policy_steps": 432,
+          "probe_steps": 129,
+          "probes": 24,
+          "solved_sources": 0,
+          "total_steps": 561
+        },
+        "rebuild": {
+          "calls": 285,
+          "candidates": 4,
+          "failed_sources": 8,
+          "policy_steps": 883,
+          "probe_steps": 202,
+          "probes": 39,
+          "solved_sources": 0,
+          "total_steps": 1085
+        }
+      },
+      "51002": {
+        "adapt": {
+          "calls": 215,
+          "candidates": 1,
+          "failed_sources": 2,
+          "policy_steps": 441,
+          "probe_steps": 143,
+          "probes": 24,
+          "solved_sources": 0,
+          "total_steps": 584
+        },
+        "rebuild": {
+          "calls": 291,
+          "candidates": 4,
+          "failed_sources": 7,
+          "policy_steps": 879,
+          "probe_steps": 219,
+          "probes": 39,
+          "solved_sources": 1,
+          "total_steps": 1098
+        }
+      },
+      "51003": {
+        "adapt": {
+          "calls": 217,
+          "candidates": 1,
+          "failed_sources": 2,
+          "policy_steps": 439,
+          "probe_steps": 133,
+          "probes": 24,
+          "solved_sources": 0,
+          "total_steps": 572
+        },
+        "rebuild": {
+          "calls": 292,
+          "candidates": 4,
+          "failed_sources": 8,
+          "policy_steps": 882,
+          "probe_steps": 205,
+          "probes": 39,
+          "solved_sources": 0,
+          "total_steps": 1087
+        }
+      }
+    },
+    "paired_wording": {
+      "both": 92,
+      "goal_only": 3,
+      "neither": 1
+    },
+    "repair_advice": {
+      "followed": 408,
+      "requests": 168,
+      "steps": 408,
+      "steps_on_failed_requests": 0
+    },
+    "repair_vs_frozen": {
+      "gained": 96,
+      "lost": 0,
+      "repeated_stale_action": 96
+    },
+    "run4": {
+      "per_seed": {
+        "41001": {
+          "hint": 50,
+          "original": 46,
+          "sequence": 55,
+          "strict": 48
+        },
+        "41002": {
+          "hint": 43,
+          "original": 43,
+          "sequence": 43,
+          "strict": 43
+        }
+      },
+      "total": {
+        "hint": 93,
+        "original": 89,
+        "sequence": 98,
+        "strict": 91
+      }
+    },
+    "run5": {
+      "before": {
+        "all_n": 192,
+        "all_ok": 187,
+        "decrease_n": 52,
+        "decrease_ok": 47,
+        "increase_n": 140,
+        "increase_ok": 140,
+        "other_n": 96,
+        "other_ok": 91,
+        "stock_n": 96,
+        "stock_ok": 96
+      },
+      "discard": {
+        "all_n": 192,
+        "all_ok": 91,
+        "decrease_n": 52,
+        "decrease_ok": 47,
+        "increase_n": 140,
+        "increase_ok": 44,
+        "other_n": 96,
+        "other_ok": 91,
+        "stock_n": 96,
+        "stock_ok": 0
+      },
+      "empty": {
+        "all_n": 192,
+        "all_ok": 46,
+        "decrease_n": 52,
+        "decrease_ok": 18,
+        "increase_n": 140,
+        "increase_ok": 28,
+        "other_n": 96,
+        "other_ok": 46,
+        "stock_n": 96,
+        "stock_ok": 0
+      },
+      "frozen": {
+        "all_n": 192,
+        "all_ok": 91,
+        "decrease_n": 52,
+        "decrease_ok": 47,
+        "increase_n": 140,
+        "increase_ok": 44,
+        "other_n": 96,
+        "other_ok": 91,
+        "stock_n": 96,
+        "stock_ok": 0
+      },
+      "repair": {
+        "all_n": 192,
+        "all_ok": 187,
+        "decrease_n": 52,
+        "decrease_ok": 47,
+        "increase_n": 140,
+        "increase_ok": 140,
+        "other_n": 96,
+        "other_ok": 91,
+        "stock_n": 96,
+        "stock_ok": 96
+      },
+      "reset": {
+        "all_n": 192,
+        "all_ok": 187,
+        "decrease_n": 52,
+        "decrease_ok": 47,
+        "increase_n": 140,
+        "increase_ok": 140,
+        "other_n": 96,
+        "other_ok": 91,
+        "stock_n": 96,
+        "stock_ok": 96
+      }
+    },
+    "runs2_3": {
+      "losses_without_advice": [],
+      "paired": {
+        "base": 30,
+        "gains": 52,
+        "losses": 1,
+        "memory": 91,
+        "n": 112,
+        "reminder": 40
+      }
+    }
+  },
+  "operations": {
+    "decrease": 26,
+    "increase": 70
+  },
+  "recovery_probes": [
+    {
+      "action": "read",
+      "feedback": "进展 E27/1",
+      "key": "E27/0"
+    },
+    {
+      "action": "read",
+      "feedback": "异常 E27/1",
+      "key": "E27/1"
+    },
+    {
+      "action": "inventory",
+      "feedback": "进展 E27/2",
+      "key": "E27/1"
+    },
+    {
+      "action": "read",
+      "feedback": "异常 E27/2",
+      "key": "E27/2"
+    },
+    {
+      "action": "inventory",
+      "feedback": "异常 E27/2",
+      "key": "E27/2"
+    },
+    {
+      "action": "login",
+      "feedback": "异常 E27/2",
+      "key": "E27/2"
+    },
+    {
+      "action": "approve",
+      "feedback": "故障解除",
+      "key": "E27/2"
+    }
+  ],
+  "scenario_groups": {
+    "changed": 12,
+    "normal": 12,
+    "pair": 36,
+    "single": 36
+  },
+  "spotcheck_calls": 65,
+  "stock_operations": {
+    "increase": 48
+  },
+  "validation_example": {
+    "acquire": [
+      1,
+      3,
+      5,
+      6,
+      8
+    ],
+    "adapt": [
+      6,
+      6,
+      8
+    ]
+  }
+}
