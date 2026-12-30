@@ -1,0 +1,814 @@
+{
+  "audit": {
+    "E18": {
+      "trials": [
+        {
+          "result": "missing",
+          "steps": []
+        },
+        {
+          "result": "missing",
+          "steps": []
+        }
+      ],
+      "contradictions": 0,
+      "old": {}
+    },
+    "E41": {
+      "trials": [
+        {
+          "result": "missing",
+          "steps": []
+        },
+        {
+          "result": "missing",
+          "steps": []
+        }
+      ],
+      "contradictions": 0,
+      "old": {}
+    },
+    "E63": {
+      "trials": [
+        {
+          "result": "missing",
+          "steps": []
+        },
+        {
+          "result": "missing",
+          "steps": []
+        }
+      ],
+      "contradictions": 0,
+      "old": {}
+    },
+    "E27": {
+      "trials": [
+        {
+          "result": "missing",
+          "steps": []
+        },
+        {
+          "result": "missing",
+          "steps": []
+        }
+      ],
+      "contradictions": 0,
+      "old": {}
+    }
+  },
+  "retired": {},
+  "pruned": {},
+  "rounds": [
+    {
+      "family": "E18",
+      "candidate": {
+        "E18/0": "approve"
+      },
+      "paths": [
+        {
+          "id": "devA-51001-006",
+          "solved": false,
+          "steps": [
+            {
+              "key": "E18/0",
+              "action": "approve",
+              "feedback": "故障解除"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-007",
+          "solved": false,
+          "steps": [
+            {
+              "key": "E18/0",
+              "action": "approve",
+              "feedback": "故障解除"
+            }
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "devA-51001-006",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E18/0",
+              "action": "read",
+              "feedback": "异常 E18/0"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-006",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E18/0",
+              "action": "inventory",
+              "feedback": "异常 E18/0"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-006",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E18/0",
+              "action": "login",
+              "feedback": "异常 E18/0"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-006",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E18/0",
+              "action": "approve",
+              "feedback": "故障解除"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-007",
+          "prefix": 5,
+          "log": [
+            {
+              "key": "E18/0",
+              "action": "read",
+              "feedback": "异常 E18/0"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-007",
+          "prefix": 5,
+          "log": [
+            {
+              "key": "E18/0",
+              "action": "inventory",
+              "feedback": "异常 E18/0"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-007",
+          "prefix": 5,
+          "log": [
+            {
+              "key": "E18/0",
+              "action": "login",
+              "feedback": "异常 E18/0"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-007",
+          "prefix": 5,
+          "log": [
+            {
+              "key": "E18/0",
+              "action": "approve",
+              "feedback": "故障解除"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "valA-51001-007",
+              "prefix": 4,
+              "log": [
+                {
+                  "key": "E18/0",
+                  "action": "approve",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "valA-51001-006",
+              "prefix": 5,
+              "log": [
+                {
+                  "key": "E18/0",
+                  "action": "approve",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gate": {
+        "gained": [
+          "valA-51001-006",
+          "valA-51001-007"
+        ],
+        "lost": [],
+        "saved": 0,
+        "confirmed": true,
+        "accept": true
+      },
+      "trial": {
+        "n": 8,
+        "solved": 3,
+        "steps": 95
+      }
+    },
+    {
+      "family": "E63",
+      "candidate": {
+        "E63/0": "login",
+        "E63/1": "read"
+      },
+      "paths": [
+        {
+          "id": "devA-51001-004",
+          "solved": false,
+          "steps": [
+            {
+              "key": "E63/0",
+              "action": "login",
+              "feedback": "故障解除"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-005",
+          "solved": false,
+          "steps": [
+            {
+              "key": "E63/0",
+              "action": "login",
+              "feedback": "进展 E63/1"
+            },
+            {
+              "key": "E63/1",
+              "action": "read",
+              "feedback": "故障解除"
+            }
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "devA-51001-004",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E63/0",
+              "action": "read",
+              "feedback": "异常 E63/0"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-004",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E63/0",
+              "action": "inventory",
+              "feedback": "异常 E63/0"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-004",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E63/0",
+              "action": "login",
+              "feedback": "故障解除"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-005",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E63/0",
+              "action": "read",
+              "feedback": "异常 E63/0"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-005",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E63/0",
+              "action": "inventory",
+              "feedback": "异常 E63/0"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-005",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E63/0",
+              "action": "login",
+              "feedback": "进展 E63/1"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-005",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E63/0",
+              "action": "login",
+              "feedback": "进展 E63/1"
+            },
+            {
+              "key": "E63/1",
+              "action": "read",
+              "feedback": "故障解除"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "valA-51001-005",
+              "prefix": 3,
+              "log": [
+                {
+                  "key": "E63/0",
+                  "action": "login",
+                  "feedback": "进展 E63/1"
+                }
+              ]
+            },
+            {
+              "id": "valA-51001-005",
+              "prefix": 3,
+              "log": [
+                {
+                  "key": "E63/0",
+                  "action": "login",
+                  "feedback": "进展 E63/1"
+                },
+                {
+                  "key": "E63/1",
+                  "action": "read",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "valA-51001-004",
+              "prefix": 3,
+              "log": [
+                {
+                  "key": "E63/0",
+                  "action": "login",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gate": {
+        "gained": [
+          "valA-51001-004",
+          "valA-51001-005"
+        ],
+        "lost": [],
+        "saved": 0,
+        "confirmed": true,
+        "accept": true
+      },
+      "trial": {
+        "n": 8,
+        "solved": 5,
+        "steps": 82
+      }
+    },
+    {
+      "family": "E27",
+      "candidate": {
+        "E27/0": "inventory",
+        "E27/1": "approve"
+      },
+      "paths": [
+        {
+          "id": "devA-51001-002",
+          "solved": true,
+          "steps": [
+            {
+              "key": "E27/0",
+              "action": "inventory",
+              "feedback": "故障解除"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-003",
+          "solved": false,
+          "steps": [
+            {
+              "key": "E27/0",
+              "action": "inventory",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "approve",
+              "feedback": "故障解除"
+            }
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "devA-51001-002",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "inventory",
+              "feedback": "故障解除"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-003",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "inventory",
+              "feedback": "进展 E27/1"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-003",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "inventory",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "read",
+              "feedback": "异常 E27/1"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-003",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "inventory",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "inventory",
+              "feedback": "异常 E27/1"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-003",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "inventory",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "login",
+              "feedback": "异常 E27/1"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-003",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "inventory",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "approve",
+              "feedback": "故障解除"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "valA-51001-002",
+              "prefix": 3,
+              "log": [
+                {
+                  "key": "E27/0",
+                  "action": "inventory",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "valA-51001-003",
+              "prefix": 3,
+              "log": [
+                {
+                  "key": "E27/0",
+                  "action": "inventory",
+                  "feedback": "进展 E27/1"
+                }
+              ]
+            },
+            {
+              "id": "valA-51001-003",
+              "prefix": 3,
+              "log": [
+                {
+                  "key": "E27/0",
+                  "action": "inventory",
+                  "feedback": "进展 E27/1"
+                },
+                {
+                  "key": "E27/1",
+                  "action": "approve",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gate": {
+        "gained": [
+          "valA-51001-003"
+        ],
+        "lost": [],
+        "saved": 1,
+        "confirmed": true,
+        "accept": true
+      },
+      "trial": {
+        "n": 8,
+        "solved": 6,
+        "steps": 75
+      }
+    },
+    {
+      "family": "E41",
+      "candidate": {
+        "E41/0": "read"
+      },
+      "paths": [
+        {
+          "id": "devA-51001-001",
+          "solved": true,
+          "steps": [
+            {
+              "key": "E41/0",
+              "action": "read",
+              "feedback": "故障解除"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-000",
+          "solved": false,
+          "steps": [
+            {
+              "key": "E41/0",
+              "action": "read",
+              "feedback": "故障解除"
+            }
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "devA-51001-001",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E41/0",
+              "action": "read",
+              "feedback": "故障解除"
+            }
+          ]
+        },
+        {
+          "id": "devA-51001-000",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E41/0",
+              "action": "read",
+              "feedback": "故障解除"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "valA-51001-001",
+              "prefix": 4,
+              "log": [
+                {
+                  "key": "E41/0",
+                  "action": "read",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "valA-51001-000",
+              "prefix": 4,
+              "log": [
+                {
+                  "key": "E41/0",
+                  "action": "read",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gate": {
+        "gained": [
+          "valA-51001-000",
+          "valA-51001-001"
+        ],
+        "lost": [],
+        "saved": 0,
+        "confirmed": true,
+        "accept": true
+      },
+      "trial": {
+        "n": 8,
+        "solved": 8,
+        "steps": 63
+      }
+    }
+  ],
+  "history": [
+    {
+      "event": "initial",
+      "memory": {},
+      "dev": {
+        "n": 8,
+        "solved": 2,
+        "steps": 104
+      },
+      "validation": {
+        "n": 8,
+        "solved": 1,
+        "steps": 106
+      }
+    },
+    {
+      "event": "keep",
+      "family": "E18",
+      "memory": {
+        "E18/0": "approve"
+      },
+      "dev": {
+        "n": 8,
+        "solved": 4,
+        "steps": 93
+      },
+      "validation": {
+        "n": 8,
+        "solved": 3,
+        "steps": 95
+      }
+    },
+    {
+      "event": "keep",
+      "family": "E63",
+      "memory": {
+        "E18/0": "approve",
+        "E63/0": "login",
+        "E63/1": "read"
+      },
+      "dev": {
+        "n": 8,
+        "solved": 6,
+        "steps": 80
+      },
+      "validation": {
+        "n": 8,
+        "solved": 5,
+        "steps": 82
+      }
+    },
+    {
+      "event": "keep",
+      "family": "E27",
+      "memory": {
+        "E18/0": "approve",
+        "E63/0": "login",
+        "E63/1": "read",
+        "E27/0": "inventory",
+        "E27/1": "approve"
+      },
+      "dev": {
+        "n": 8,
+        "solved": 7,
+        "steps": 74
+      },
+      "validation": {
+        "n": 8,
+        "solved": 6,
+        "steps": 75
+      }
+    },
+    {
+      "event": "keep",
+      "family": "E41",
+      "memory": {
+        "E18/0": "approve",
+        "E63/0": "login",
+        "E63/1": "read",
+        "E27/0": "inventory",
+        "E27/1": "approve",
+        "E41/0": "read"
+      },
+      "dev": {
+        "n": 8,
+        "solved": 8,
+        "steps": 63
+      },
+      "validation": {
+        "n": 8,
+        "solved": 8,
+        "steps": 63
+      }
+    }
+  ],
+  "final": {
+    "E18/0": "approve",
+    "E63/0": "login",
+    "E63/1": "read",
+    "E27/0": "inventory",
+    "E27/1": "approve",
+    "E41/0": "read"
+  },
+  "calls": 278,
+  "memo_hits": 557
+}
