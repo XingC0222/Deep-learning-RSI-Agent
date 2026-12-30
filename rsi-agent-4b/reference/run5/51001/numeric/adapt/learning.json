@@ -1,0 +1,591 @@
+{
+  "audit": {
+    "E63": {
+      "trials": [
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "devB-51001-005",
+              "prefix": 4,
+              "log": [
+                {
+                  "key": "E63/0",
+                  "action": "login",
+                  "feedback": "进展 E63/1"
+                }
+              ]
+            },
+            {
+              "id": "devB-51001-005",
+              "prefix": 4,
+              "log": [
+                {
+                  "key": "E63/0",
+                  "action": "login",
+                  "feedback": "进展 E63/1"
+                },
+                {
+                  "key": "E63/1",
+                  "action": "read",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "devB-51001-004",
+              "prefix": 3,
+              "log": [
+                {
+                  "key": "E63/0",
+                  "action": "login",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contradictions": 0,
+      "old": {
+        "E63/0": "login",
+        "E63/1": "read"
+      }
+    },
+    "E18": {
+      "trials": [
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "devB-51001-006",
+              "prefix": 5,
+              "log": [
+                {
+                  "key": "E18/0",
+                  "action": "approve",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "devB-51001-007",
+              "prefix": 3,
+              "log": [
+                {
+                  "key": "E18/0",
+                  "action": "approve",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contradictions": 0,
+      "old": {
+        "E18/0": "approve"
+      }
+    },
+    "E27": {
+      "trials": [
+        {
+          "result": "contradiction",
+          "steps": [
+            {
+              "id": "devB-51001-002",
+              "prefix": 4,
+              "log": [
+                {
+                  "key": "E27/0",
+                  "action": "inventory",
+                  "feedback": "异常 E27/0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "result": "contradiction",
+          "steps": [
+            {
+              "id": "devB-51001-003",
+              "prefix": 3,
+              "log": [
+                {
+                  "key": "E27/0",
+                  "action": "inventory",
+                  "feedback": "异常 E27/0"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contradictions": 2,
+      "old": {
+        "E27/0": "inventory",
+        "E27/1": "approve"
+      }
+    },
+    "E41": {
+      "trials": [
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "devB-51001-001",
+              "prefix": 3,
+              "log": [
+                {
+                  "key": "E41/0",
+                  "action": "read",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "devB-51001-000",
+              "prefix": 4,
+              "log": [
+                {
+                  "key": "E41/0",
+                  "action": "read",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contradictions": 0,
+      "old": {
+        "E41/0": "read"
+      }
+    }
+  },
+  "retired": {
+    "E27/0": "inventory",
+    "E27/1": "approve"
+  },
+  "pruned": {
+    "E18/0": "approve",
+    "E63/0": "login",
+    "E63/1": "read",
+    "E41/0": "read"
+  },
+  "rounds": [
+    {
+      "family": "E27",
+      "candidate": {
+        "E27/0": "read",
+        "E27/1": "inventory",
+        "E27/2": "approve"
+      },
+      "paths": [
+        {
+          "id": "devB-51001-002",
+          "solved": false,
+          "steps": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "inventory",
+              "feedback": "故障解除"
+            }
+          ]
+        },
+        {
+          "id": "devB-51001-003",
+          "solved": false,
+          "steps": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "inventory",
+              "feedback": "进展 E27/2"
+            },
+            {
+              "key": "E27/2",
+              "action": "approve",
+              "feedback": "故障解除"
+            }
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "devB-51001-002",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            }
+          ]
+        },
+        {
+          "id": "devB-51001-002",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "read",
+              "feedback": "异常 E27/1"
+            }
+          ]
+        },
+        {
+          "id": "devB-51001-002",
+          "prefix": 4,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "inventory",
+              "feedback": "故障解除"
+            }
+          ]
+        },
+        {
+          "id": "devB-51001-003",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            }
+          ]
+        },
+        {
+          "id": "devB-51001-003",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "read",
+              "feedback": "异常 E27/1"
+            }
+          ]
+        },
+        {
+          "id": "devB-51001-003",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "inventory",
+              "feedback": "进展 E27/2"
+            }
+          ]
+        },
+        {
+          "id": "devB-51001-003",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "inventory",
+              "feedback": "进展 E27/2"
+            },
+            {
+              "key": "E27/2",
+              "action": "read",
+              "feedback": "异常 E27/2"
+            }
+          ]
+        },
+        {
+          "id": "devB-51001-003",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "inventory",
+              "feedback": "进展 E27/2"
+            },
+            {
+              "key": "E27/2",
+              "action": "inventory",
+              "feedback": "异常 E27/2"
+            }
+          ]
+        },
+        {
+          "id": "devB-51001-003",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "inventory",
+              "feedback": "进展 E27/2"
+            },
+            {
+              "key": "E27/2",
+              "action": "login",
+              "feedback": "异常 E27/2"
+            }
+          ]
+        },
+        {
+          "id": "devB-51001-003",
+          "prefix": 3,
+          "log": [
+            {
+              "key": "E27/0",
+              "action": "read",
+              "feedback": "进展 E27/1"
+            },
+            {
+              "key": "E27/1",
+              "action": "inventory",
+              "feedback": "进展 E27/2"
+            },
+            {
+              "key": "E27/2",
+              "action": "approve",
+              "feedback": "故障解除"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "valB-51001-003",
+              "prefix": 4,
+              "log": [
+                {
+                  "key": "E27/0",
+                  "action": "read",
+                  "feedback": "进展 E27/1"
+                }
+              ]
+            },
+            {
+              "id": "valB-51001-003",
+              "prefix": 4,
+              "log": [
+                {
+                  "key": "E27/0",
+                  "action": "read",
+                  "feedback": "进展 E27/1"
+                },
+                {
+                  "key": "E27/1",
+                  "action": "inventory",
+                  "feedback": "进展 E27/2"
+                }
+              ]
+            },
+            {
+              "id": "valB-51001-003",
+              "prefix": 4,
+              "log": [
+                {
+                  "key": "E27/0",
+                  "action": "read",
+                  "feedback": "进展 E27/1"
+                },
+                {
+                  "key": "E27/1",
+                  "action": "inventory",
+                  "feedback": "进展 E27/2"
+                },
+                {
+                  "key": "E27/2",
+                  "action": "approve",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "result": "ok",
+          "steps": [
+            {
+              "id": "valB-51001-002",
+              "prefix": 5,
+              "log": [
+                {
+                  "key": "E27/0",
+                  "action": "read",
+                  "feedback": "进展 E27/1"
+                }
+              ]
+            },
+            {
+              "id": "valB-51001-002",
+              "prefix": 5,
+              "log": [
+                {
+                  "key": "E27/0",
+                  "action": "read",
+                  "feedback": "进展 E27/1"
+                },
+                {
+                  "key": "E27/1",
+                  "action": "inventory",
+                  "feedback": "故障解除"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gate": {
+        "gained": [
+          "valB-51001-002",
+          "valB-51001-003"
+        ],
+        "lost": [],
+        "saved": 0,
+        "confirmed": true,
+        "accept": true
+      },
+      "trial": {
+        "n": 8,
+        "solved": 8,
+        "steps": 67
+      }
+    }
+  ],
+  "history": [
+    {
+      "event": "initial",
+      "memory": {
+        "E18/0": "approve",
+        "E63/0": "login",
+        "E63/1": "read",
+        "E27/0": "inventory",
+        "E27/1": "approve",
+        "E41/0": "read"
+      },
+      "dev": {
+        "n": 8,
+        "solved": 6,
+        "steps": 75
+      },
+      "validation": {
+        "n": 8,
+        "solved": 6,
+        "steps": 75
+      }
+    },
+    {
+      "event": "retire",
+      "memory": {
+        "E18/0": "approve",
+        "E63/0": "login",
+        "E63/1": "read",
+        "E41/0": "read"
+      },
+      "dev": {
+        "n": 8,
+        "solved": 6,
+        "steps": 75
+      },
+      "validation": {
+        "n": 8,
+        "solved": 6,
+        "steps": 75
+      }
+    },
+    {
+      "event": "keep",
+      "family": "E27",
+      "memory": {
+        "E18/0": "approve",
+        "E63/0": "login",
+        "E63/1": "read",
+        "E41/0": "read",
+        "E27/0": "read",
+        "E27/1": "inventory",
+        "E27/2": "approve"
+      },
+      "dev": {
+        "n": 8,
+        "solved": 8,
+        "steps": 65
+      },
+      "validation": {
+        "n": 8,
+        "solved": 8,
+        "steps": 67
+      }
+    }
+  ],
+  "final": {
+    "E18/0": "approve",
+    "E63/0": "login",
+    "E63/1": "read",
+    "E41/0": "read",
+    "E27/0": "read",
+    "E27/1": "inventory",
+    "E27/2": "approve"
+  },
+  "calls": 211,
+  "memo_hits": 221
+}
